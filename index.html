@@ -329,4 +329,809 @@
     }
 
     .promo-old {
-      font-size:
+      font-size: 11px;
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+
+    .promo-price {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--rose-dark);
+      text-align: right;
+    }
+
+    .promo-price.sage-price {
+      color: var(--sage);
+    }
+
+    .promo-notes {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 12px 14px;
+      font-size: 12px;
+      color: var(--ink);
+    }
+
+    .promo-notes p {
+      margin: 4px 0;
+    }
+
+    /* 價目清單 */
+    .price-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+      margin-bottom: 8px;
+    }
+
+    .price-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .price-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 0;
+      border-bottom: 1px dashed #F3E3E7;
+    }
+
+    .price-item:last-child {
+      border-bottom: none;
+    }
+
+    .item-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .item-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 2px 0 0;
+    }
+
+    .item-right {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .item-cost {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .item-action {
+      display: block;
+      font-size: 11px;
+      color: var(--rose-dark);
+      text-decoration: underline;
+      margin-top: 2px;
+      background: transparent;
+      padding: 0;
+    }
+
+    .note-box {
+      margin-top: 12px;
+      background: var(--sage-light);
+      border-radius: 16px;
+      padding: 12px 14px;
+      font-size: 12px;
+    }
+
+    .note-box p {
+      margin: 4px 0;
+    }
+
+    .removal-grid {
+      margin-top: 12px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    .removal-cell {
+      background: var(--cream);
+      border: 1px solid #DCE8DD;
+      border-radius: 14px;
+      padding: 8px 6px;
+    }
+
+    /* 頁籤列 */
+    .tabs-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+    }
+
+    .tab-btn {
+      flex-shrink: 0;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #fff;
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+
+    .tab-btn.active {
+      background: var(--rose);
+      color: #fff;
+      border-color: var(--rose);
+    }
+
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .step-item {
+      background: var(--cream);
+      border-radius: 16px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      font-size: 13px;
+    }
+
+    .pay-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    .pay-cell {
+      background: var(--blush);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 10px 8px;
+      font-weight: 600;
+    }
+
+    /* 作品與 QR Code */
+    .qr-box {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 14px;
+      margin: 8px 0 14px;
+    }
+
+    .qr-box img {
+      width: 132px;
+      height: 132px;
+      border-radius: 12px;
+      background: #fff;
+      padding: 6px;
+    }
+
+    .social-btns {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    .btn-line {
+      background: #06C755;
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 16px;
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn-ig {
+      background: var(--rose-dark);
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 16px;
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    /* 地圖區塊 */
+    .map-frame {
+      width: 100%;
+      height: 230px;
+      border: 1px solid #DCE8DD;
+      border-radius: 16px;
+      overflow: hidden;
+      margin-top: 12px;
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* 頁尾與手機底部固定列 */
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding: 16px 16px 24px;
+    }
+
+    .bottom-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      border-top: 1px solid var(--line);
+      padding: 10px 14px;
+    }
+
+    .bottom-inner {
+      max-width: 520px;
+      margin: 0 auto;
+      display: flex;
+      gap: 8px;
+    }
+
+    .bottom-map {
+      flex: 1;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 10px 8px;
+      font-size: 12px;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .bottom-book {
+      flex: 2;
+      background: var(--rose);
+      color: #fff;
+      border-radius: 999px;
+      padding: 10px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    @media (min-width: 640px) {
+      .nav-links {
+        display: flex;
+      }
+      .promo-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .social-btns {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pay-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      .bottom-bar {
+        display: none;
+      }
+      body {
+        padding-bottom: 24px;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <script>
+    const SFEI_LINE_URL = "https://line.me/R/ti/p/@877kiykm";
+    const SFEI_IG_URL = "https://www.instagram.com/sfei_studio/";
+    const SFEI_MAP_URL = "https://www.google.com/maps/search/?api=1&query=高雄市苓雅區新光路54號";
+
+    function openLineBooking(presetMessage) {
+      const text = encodeURIComponent(presetMessage || "您好，我想預約 SFei 舒菲美學的服務！");
+      const sep = SFEI_LINE_URL.indexOf("?") === -1 ? "?" : "&";
+      window.open(SFEI_LINE_URL + sep + "text=" + text, "_blank", "noopener,noreferrer");
+    }
+  </script>
+
+  <!-- 頂部導覽列 -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand-link">
+        <span class="brand-en">SFei</span>
+        <span class="brand-zh">舒菲美學</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#promo">12月優惠</a>
+        <a href="#pricing">全項目價目</a>
+        <a href="#notices">預約與須知</a>
+        <a href="#location">交通位置</a>
+      </nav>
+      <button type="button" class="btn-pill" onclick="openLineBooking('您好，我想預約 SFei 舒菲美學的 12 月年終優惠活動！')">
+        <span>♡</span><span>立即預約</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- 1. 首頁主視覺 -->
+    <section class="card hero section-block">
+      <div class="wreath">
+        <span class="wreath-en">SFei</span>
+        <span class="wreath-zh">舒菲美學</span>
+      </div>
+      <p class="hero-tag">高雄總圖對面・採完全預約制私人美學空間</p>
+      <h1 class="hero-title">半永久霧眉・日式美睫嫁接・精油溫感放鬆</h1>
+      <p class="hero-desc">
+        一人一組拋棄式衛生耗材，為您量身打造原生感素顏眉型、輕盈自然美睫與舒壓芳療時光。
+      </p>
+
+      <div class="quick-grid">
+        <a href="#promo" class="quick-item promo-highlight">
+          <span>🎄</span><span>12月年終優惠</span>
+        </a>
+        <a href="#pricing" class="quick-item">
+          <span>💎</span><span>全項目價目</span>
+        </a>
+        <a href="#notices" class="quick-item">
+          <span>📋</span><span>預約須知</span>
+        </a>
+        <a href="#location" class="quick-item">
+          <span>📍</span><span>交通位置</span>
+        </a>
+        <a href="#portfolio" class="quick-item">
+          <span>📸</span><span>IG / 官方LINE</span>
+        </a>
+        <button type="button" class="quick-item cta-item" onclick="openLineBooking('您好，我想查詢 12 月年終優惠的可預約時段！')">
+          <span>💬</span><span>查詢空檔</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. 12月年終優惠活動 -->
+    <section id="promo" class="section-block">
+      <div class="promo-box">
+        <div style="text-align:center;">
+          <span class="promo-badge">🎄 12月年終優惠・額滿為止</span>
+          <h2 class="sec-title" style="font-size:24px;">12 月年終優惠活動</h2>
+          <p style="margin:4px 0 0;font-size:12px;color:#B86B7E;font-weight:600;">
+            ✨ 以上半永久紋繡項目皆含「三個月內免費補色」
+          </p>
+        </div>
+
+        <div class="promo-grid">
+          <div class="promo-card">
+            <div>
+              <span class="promo-tag">人氣首選</span>
+              <h3 class="promo-name">柔霧眉</h3>
+              <p class="promo-old">原價 $3,999</p>
+            </div>
+            <div>
+              <div class="promo-price">$2,500</div>
+              <button type="button" class="btn-pill" style="margin-top:4px;font-size:11px;padding:5px 12px;"
+                onclick="openLineBooking('您好，我想預約【12月年終優惠－柔霧眉 $2500】！')">搶先預約</button>
+            </div>
+          </div>
+
+          <div class="promo-card">
+            <div>
+              <span class="promo-tag" style="background:#FFF4E0;color:#B99252;">超值組合</span>
+              <h3 class="promo-name">柔霧眉 ＋ 美瞳線</h3>
+              <p class="promo-old">原價 $6,598</p>
+            </div>
+            <div>
+              <div class="promo-price">$3,999</div>
+              <button type="button" class="btn-pill" style="margin-top:4px;font-size:11px;padding:5px 12px;"
+                onclick="openLineBooking('您好，我想預約【12月年終優惠－柔霧眉＋美瞳線 $3999】！')">搶先預約</button>
+            </div>
+          </div>
+
+          <div class="promo-card">
+            <div>
+              <span class="promo-tag">限量招募</span>
+              <h3 class="promo-name">歐式霧唇麻豆價</h3>
+              <p class="promo-old">原價 $3,999</p>
+            </div>
+            <div>
+              <div class="promo-price">$1,500</div>
+              <button type="button" class="btn-pill" style="margin-top:4px;font-size:11px;padding:5px 12px;"
+                onclick="openLineBooking('您好，我想預約【12月年終優惠－歐式霧唇麻豆價 $1500】！')">搶先預約</button>
+            </div>
+          </div>
+
+          <div class="promo-card">
+            <div>
+              <span class="promo-tag" style="background:#EEF4EF;color:#7E9A82;">美睫體驗</span>
+              <h3 class="promo-name">角蛋白（體驗價）</h3>
+              <p class="promo-old">原價 $799</p>
+            </div>
+            <div>
+              <div class="promo-price sage-price">$599</div>
+              <button type="button" class="btn-pill" style="background:#7E9A82;margin-top:4px;font-size:11px;padding:5px 12px;"
+                onclick="openLineBooking('您好，我想預約【12月年終優惠－角蛋白體驗價 $599】！')">搶先預約</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="promo-notes">
+          <p style="font-weight:700;color:#B86B7E;">♥ 12 月優惠活動預約小叮嚀：</p>
+          <p>• 私訊 LINE、IG 或臉書預約，<strong>名額額滿為止</strong>。</p>
+          <p>• 若已預約需改期或取消，請於 <strong>施作前 3 日</strong> 提早告知，以利安排。</p>
+          <p>• 霧唇及霧眉需配合久躺 <strong>3～5 小時</strong>，趕時間者請勿預約。</p>
+          <p>• 優惠活動作品 <strong>須可同意照相 PO IG 及臉書</strong>。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 常態服務項目與價目表 -->
+    <section id="pricing" class="section-block">
+      <div class="sec-head">
+        <p class="sec-sub">Service &amp; Price List</p>
+        <h2 class="sec-title">常態服務項目與價目表</h2>
+        <div class="sec-heart">♡ ♡ ♡</div>
+      </div>
+
+      <!-- 半永久紋繡 -->
+      <div class="card" style="margin-bottom:16px;">
+        <div class="price-header">
+          <div>
+            <span class="promo-tag">即刻美顏</span>
+            <h3 style="margin:4px 0 0;font-size:17px;">半永久紋繡系列</h3>
+          </div>
+          <span style="font-size:12px;color:var(--muted);">常態原價</span>
+        </div>
+
+        <ul class="price-list">
+          <li class="price-item">
+            <div>
+              <p class="item-title">訂製柔霧眉</p>
+              <p class="item-sub">客製化眉型設計・含三個月內免費補色</p>
+            </div>
+            <div class="item-right">
+              <div class="item-cost">$3,999</div>
+              <span style="font-size:10px;color:#B86B7E;">12月優惠 $2,500</span>
+            </div>
+          </li>
+          <li class="price-item">
+            <div>
+              <p class="item-title">美瞳內眼線</p>
+              <p class="item-sub">自然放大雙眼・含三個月內免費補色</p>
+            </div>
+            <div class="item-right">
+              <div class="item-cost">$2,599</div>
+              <button type="button" class="item-action" onclick="openLineBooking('您好，我想預約【美瞳內眼線 $2599】，請問近期可預約時段？')">預約此項</button>
+            </div>
+          </li>
+          <li class="price-item">
+            <div>
+              <p class="item-title">歐式好氣色霧唇</p>
+              <p class="item-sub">改善暗沉唇色・含三個月內免費補色</p>
+            </div>
+            <div class="item-right">
+              <div class="item-cost">$3,999</div>
+              <span style="font-size:10px;color:#B86B7E;">12月麻豆價 $1,500</span>
+            </div>
+          </li>
+          <li class="price-item">
+            <div>
+              <p class="item-title">修眉毛（一人一刀片）</p>
+              <p class="item-sub">拋棄式獨立刀片修整雜毛與眉型</p>
+            </div>
+            <div class="item-right">
+              <div class="item-cost">$100</div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="note-box">
+          <p style="font-weight:700;color:#7E9A82;">🌿 紋繡專屬保障與新客優惠</p>
+          <p>• 以上半永久紋繡均含 <strong>三個月內免費補色乙次</strong>。</p>
+          <p>• 常態價紋繡及美睫嫁接 <strong>新客可享 9 折優惠</strong>（優惠活動不併用）。</p>
+        </div>
+      </div>
+
+      <!-- 日式美睫與睫毛管理 -->
+      <div class="card" style="margin-bottom:16px;">
+        <div class="price-header">
+          <div>
+            <span class="promo-tag" style="background:#EEF4EF;color:#7E9A82;">日系輕柔毛質</span>
+            <h3 style="margin:4px 0 0;font-size:17px;">日式美睫嫁接・睫毛管理</h3>
+          </div>
+          <span style="font-size:12px;color:var(--muted);">新客享 9 折</span>
+        </div>
+
+        <ul class="price-list">
+          <li class="price-item">
+            <div>
+              <p class="item-title">自然單根 100-120 本</p>
+              <p class="item-sub">根根分明・偽素顏清透感</p>
+            </div>
+            <div class="item-right">
+              <div class="item-cost">$599</div>
+              <button type="button" class="item-action" style="color:#7E9A82;" onclick="openLineBooking('您好，我想預約【日式美睫－自然單根 100-120本 $599】')">預約此項</button>
+            </div>
+          </li>
+          <li class="price-item">
+            <div>
+              <p class="item-title">微濃妝感 140-160 本</p>
+              <p class="item-sub">自帶眼線感・日常上班約會首選</p>
+            </div>
+            <div class="item-right">
+              <div class="item-cost">$799</div>
+              <button type="button" class="item-action" style="color:#7E9A82;" onclick="openLineBooking('您好，我想預約【日式美睫－微濃妝感 140-160本 $799】')">預約此項</button>
+            </div>
+          </li>
+          <li class="price-item">
+            <div>
+              <p class="item-title">濃密款（三葉草 / YY / 3D...）</p>
+              <p class="item-sub">蓬鬆編織感・電眼層次放大</p>
+            </div>
+            <div class="item-right">
+              <div class="item-cost">$999</div>
+              <button type="button" class="item-action" style="color:#7E9A82;" onclick="openLineBooking('您好，我想預約【日式美睫－濃密款 $999】')">預約此項</button>
+            </div>
+          </li>
+          <li class="price-item">
+            <div>
+              <p class="item-title">睫毛管理（角蛋白）</p>
+              <p class="item-sub" style="color:#B86B7E;font-weight:600;">✨ 12月體驗價 $599｜包堂享買 3 送 1</p>
+            </div>
+            <div class="item-right">
+              <div class="item-cost">$799</div>
+              <button type="button" class="item-action" style="color:#7E9A82;" onclick="openLineBooking('您好，我想預約【睫毛管理（角蛋白）】')">預約此項</button>
+            </div>
+          </li>
+        </ul>
+
+        <div class="removal-grid">
+          <div class="removal-cell">
+            <div style="font-weight:600;">本店卸睫續接</div>
+            <div style="color:#7E9A82;font-weight:700;margin-top:2px;">免費</div>
+          </div>
+          <div class="removal-cell">
+            <div style="font-weight:600;">他店卸睫續接</div>
+            <div style="font-weight:700;margin-top:2px;">$100</div>
+          </div>
+          <div class="removal-cell">
+            <div style="font-weight:600;">他店卸睫不續接</div>
+            <div style="font-weight:700;margin-top:2px;">$100</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 精油溫感放鬆 -->
+      <div class="card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;">
+        <div style="max-width:480px;">
+          <span class="promo-tag" style="background:#FFF4E0;color:#B99252;">身心舒壓芳療</span>
+          <h3 style="margin:4px 0 4px;font-size:17px;">精油溫感放鬆</h3>
+          <p class="item-sub">嚴選植萃精油搭配溫感手技，釋放肩頸與日常緊繃壓力，歡迎私訊諮詢課程時間與方案。</p>
+        </div>
+        <button type="button" class="btn-pill" style="background:#B99252;padding:10px 16px;"
+          onclick="openLineBooking('您好，我想諮詢【精油溫感放鬆】的課程內容與價格！')">私訊諮詢方案 →</button>
+      </div>
+    </section>
+
+    <!-- 4. 預約須知・操作流程・補色・改眉 -->
+    <section id="notices" class="section-block">
+      <div class="sec-head">
+        <p class="sec-sub">Booking &amp; Care Guide</p>
+        <h2 class="sec-title">預約須知與服務說明</h2>
+        <div class="sec-heart">♡ ♡ ♡</div>
+      </div>
+
+      <div class="tabs-bar">
+        <button type="button" class="tab-btn active" onclick="switchTab('tab-booking', this)">預約與付款</button>
+        <button type="button" class="tab-btn" onclick="switchTab('tab-steps', this)">霧眉操作過程</button>
+        <button type="button" class="tab-btn" onclick="switchTab('tab-retouch', this)">補色說明</button>
+        <button type="button" class="tab-btn" onclick="switchTab('tab-coverup', this)">改眉須知</button>
+      </div>
+
+      <div id="tab-booking" class="tab-panel active card">
+        <h3 style="margin:0 0 10px;font-size:16px;">✔ 預約須知（請詳閱後預約）</h3>
+        <div class="step-item">
+          <strong>1. 採完全預約制</strong>
+          <div class="item-sub">請透過官方 LINE（@877kiykm）、IG 或粉專私訊預約，未預約或未預約成功請勿自行前往。</div>
+        </div>
+        <div class="step-item">
+          <strong>2. 匯款定金才算預約成功</strong>
+          <div class="item-sub">若該時段有其他客人先匯定金約走，會將時間優先讓給先匯定金的客人。</div>
+        </div>
+        <div class="step-item">
+          <strong>3. 請準時勿遲到，預約僅保留 10 分鐘</strong>
+          <div class="item-sub">為維護服務品質並避免影響下一位客人的權利，逾時將視同取消。</div>
+        </div>
+        <div class="step-item">
+          <strong>4. 更改時間需於「三天前」告知</strong>
+          <div class="item-sub">定金保留僅限一次更改時間，謝謝大家的體諒與配合。</div>
+        </div>
+
+        <h4 style="margin:16px 0 8px;font-size:14px;">♡ 多元付款方式</h4>
+        <div class="pay-grid">
+          <div class="pay-cell">現金</div>
+          <div class="pay-cell">刷卡</div>
+          <div class="pay-cell">匯款</div>
+          <div class="pay-cell">無卡分期<div style="font-size:10px;color:#B86B7E;margin-top:2px;">可分 3/6/12/18/24 期</div></div>
+        </div>
+      </div>
+
+      <div id="tab-steps" class="tab-panel card">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+          <h3 style="margin:0;font-size:16px;">霧眉操作過程</h3>
+          <span class="promo-tag">約 2.5～5 小時（依項目）</span>
+        </div>
+        <div class="step-item"><strong>1. 講解紋繡細節</strong><div class="item-sub">操作前完整溝通說明與衛教確認。</div></div>
+        <div class="step-item"><strong>2. 溝通設計</strong><div class="item-sub">依臉型與骨骼設計專屬眉型、調配眉色，先畫眉給顧客確認。</div></div>
+        <div class="step-item"><strong>3. 操作中</strong><div class="item-sub">過程溫和舒適，安心休息小睡、等著變美（趕時間者勿約）。</div></div>
+        <div class="step-item"><strong>4. 微調及確認</strong><div class="item-sub">坐起照鏡與顧客做最後細節確認及部分微調。</div></div>
+        <div class="step-item"><strong>5. 術後保養說明</strong><div class="item-sub">提供居家修護包、詳細說明術後保養細節及預約補色時間。</div></div>
+      </div>
+
+      <div id="tab-retouch" class="tab-panel card">
+        <div style="background:var(--blush);border-radius:16px;padding:14px;text-align:center;margin-bottom:12px;">
+          <div style="font-size:11px;color:#B86B7E;font-weight:600;">PERMANENT MAKE-UP</div>
+          <h3 style="margin:4px 0 0;font-size:17px;">首次贈 2～3 個月內補色乙次</h3>
+        </div>
+        <div class="step-item">
+          <strong>後續補色計算方式</strong>
+          <div class="item-sub">• 補色費用以 <strong>半年、一年</strong> 為計算基準。<br>• 有在固定時間內回來補色，補色價格都不會變。<br>• 若 <strong>超過一年</strong>，則會以當下原價重新計費。</div>
+        </div>
+        <div class="note-box">
+          <strong>為什麼需要補色呢？</strong>
+          <p>1. 半永久紋繡使用植物性色乳，會隨著人體自然新陳代謝淡化。</p>
+          <p>2. 上色與留色情況根據每個人的膚質、代謝速度與保養方式而有所不同，二次補色可針對第一次操作的留色狀況進行微調。</p>
+        </div>
+      </div>
+
+      <div id="tab-coverup" class="tab-panel card">
+        <h3 style="margin:0 0 10px;font-size:16px;">改眉須知 ♡</h3>
+        <div class="step-item">
+          <strong>有底色者請先傳照片評估：</strong>
+          <div class="item-sub">• 需拍 <strong>正面全臉、眼睛直視鏡頭</strong> 清楚的眉毛照片。<br>• 請使用手機 <strong>內建相機拍攝</strong>（勿開濾鏡、勿開美顏、勿畫眉毛），光線要充足，老師才能準確評估是否能改眉！</div>
+        </div>
+        <div class="promo-notes">
+          <p style="font-weight:700;color:#B86B7E;font-size:13px;">眉毛轉色費用：另 + $1,000 ～ $2,500（依複雜度計費）</p>
+          <p>• 若評估後不需轉色，價錢就與一般柔霧眉相同。</p>
+          <p>• 需不需要轉色，預約當面我們也會再一起詳細講解溝通 ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 作品集與官方預約管道 -->
+    <section id="portfolio" class="section-block">
+      <div class="sec-head">
+        <p class="sec-sub">Portfolio &amp; Official LINE</p>
+        <h2 class="sec-title">作品集與官方預約管道</h2>
+        <div class="sec-heart">♡ ♡ ♡</div>
+      </div>
+
+      <div class="card" style="text-align:center;">
+        <p class="item-sub" style="max-width:440px;margin:0 auto;">
+          更多霧眉留色實拍、日式美睫款式與 12 月限時釋出空檔，歡迎加入官方 LINE 或追蹤 Instagram！
+        </p>
+
+        <div class="qr-box">
+          <img src="https://qr-official.line.me/gs/M_877kiykm_GW.png?oat_content=qr" alt="SFei 舒菲美學 LINE 官方帳號 QR Code" />
+          <span style="font-size:12px;font-weight:700;margin-top:6px;">LINE 官方帳號：@877kiykm</span>
+          <span style="font-size:10px;color:var(--muted);">手機掃碼或點擊下方按鈕立即加入</span>
+        </div>
+
+        <div class="social-btns">
+          <button type="button" class="btn-line" onclick="openLineBooking('您好，我想預約 SFei 舒菲美學的服務！')">
+            <span>💬</span><span>加入官方 LINE 預約</span>
+          </button>
+          <a href="https://www.instagram.com/sfei_studio/" target="_blank" rel="noopener noreferrer" class="btn-ig">
+            <span>📸</span><span>Instagram：@sfei_studio</span>
+          </a>
+        </div>
+        <p style="font-size:11px;color:var(--muted);margin-top:10px;">Facebook 粉專搜尋：Shu Yu Yang</p>
+      </div>
+    </section>
+
+    <!-- 6. 工作室位置與交通 -->
+    <section id="location" class="section-block">
+      <div class="sec-head">
+        <p class="sec-sub">Location &amp; Access</p>
+        <h2 class="sec-title">工作室位置與交通</h2>
+        <div class="sec-heart">♡ ♡ ♡</div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;">
+          <div>
+            <span class="promo-tag" style="background:#EEF4EF;color:#7E9A82;">高雄苓雅區・三多商圈</span>
+            <span class="promo-tag">📍 地點：高雄總圖對面</span>
+            <h3 style="margin:6px 0 4px;font-size:17px;">高雄市苓雅區新光路 54 號（懿髮廊 2 樓）</h3>
+            <p class="item-sub">🚇 高雄捷運紅線至 <strong>三多商圈站 2 號出口</strong>，步行約 400 公尺（約 5～10 分鐘）</p>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=高雄市苓雅區新光路54號" target="_blank" rel="noopener noreferrer"
+            class="btn-pill" style="background:#7E9A82;padding:10px 16px;">開啟 Google 地圖導航</a>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            title="SFei 舒菲美學地圖"
+            src="https://maps.google.com/maps?q=高雄市苓雅區新光路54號&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <p style="font-size:11px;color:var(--muted);text-align:center;margin:10px 0 0;">
+          ※ 採完全預約制，抵達一樓「懿髮廊」後請上 2 樓或傳 LINE／IG 通知我們為您開門。
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="font-weight:700;font-size:15px;color:var(--ink);">✦ SFei 舒菲美學</div>
+    <p style="margin:4px 0;">高雄市苓雅區新光路 54 號（懿髮廊 2 樓｜高雄總圖對面）｜LINE: @877kiykm｜IG: @sfei_studio</p>
+    <p style="margin:0;font-size:11px;opacity:0.8;">© SFei Studio. All Rights Reserved.</p>
+  </footer>
+
+  <!-- 手機底部固定預約列 -->
+  <div class="bottom-bar">
+    <div class="bottom-inner">
+      <a href="https://www.google.com/maps/search/?api=1&query=高雄市苓雅區新光路54號" target="_blank" rel="noopener noreferrer" class="bottom-map">
+        📍 地圖導航
+      </a>
+      <button type="button" class="bottom-book" onclick="openLineBooking('您好，我想預約 SFei 舒菲美學的 12 月年終優惠活動！')">
+        <span>♡</span><span>立即預約 12月優惠</span>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    function switchTab(panelId, btnEl) {
+      var panels = document.querySelectorAll('.tab-panel');
+      for (var i = 0; i < panels.length; i++) {
+        panels[i].classList.remove('active');
+      }
+      var target = document.getElementById(panelId);
+      if (target) {
+        target.classList.add('active');
+      }
+
+      var btns = document.querySelectorAll('.tab-btn');
+      for (var j = 0; j < btns.length; j++) {
+        btns[j].classList.remove('active');
+      }
+      if (btnEl) {
+        btnEl.classList.add('active');
+      }
+    }
+  </script>
+</body>
+</html>
