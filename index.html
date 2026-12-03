@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SFei 舒菲美學｜高雄半永久霧眉・日式美睫嫁接・精油溫感放鬆</title>
-  <meta name="description" content="高雄苓雅區預約制私人美學空間 SFei 舒菲美學，提供訂製柔霧眉、美瞳內眼線、歐式霧唇、日式美睫嫁接與精油溫感放鬆。捷運三多商圈站步行5分鐘。" />
+  <title>SFei 舒菲美學｜12月年終優惠・高雄半永久霧眉・日式美睫・芳療</title>
+  <meta name="description" content="高雄苓雅區預約制私人美學空間 SFei 舒菲美學（高雄總圖對面），12月年終優惠：柔霧眉$2500、柔霧眉+美瞳線$3999、歐式霧唇麻豆價$1500、角蛋白體驗價$599。" />
 
   <!-- LINE / FB / IG 分享預覽卡片設定 -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="SFei 舒菲美學｜高雄半永久霧眉・日式美睫・芳療" />
-  <meta property="og:description" content="採預約制｜訂製柔霧眉 $3999、日式美睫 $599 起、精油溫感放鬆。高雄市苓雅區新光路54號2樓（三多商圈2號出口步行5分鐘）。" />
+  <meta property="og:title" content="SFei 舒菲美學｜12月年終優惠活動開跑 ♡" />
+  <meta property="og:description" content="柔霧眉 $2500｜柔霧眉+美瞳線 $3999｜歐式霧唇麻豆價 $1500｜角蛋白體驗價 $599（含三個月內免費補色）。高雄總圖對面・三多商圈站步行5分鐘。" />
   <meta property="og:url" content="https://sfei-studio.netlify.app/" />
   <meta property="og:image" content="https://sfei-studio.netlify.app/og-cover.jpg" />
 
@@ -41,7 +41,7 @@
             logo: ['"Cormorant Garamond"', 'serif']
           },
           boxShadow: {
-            soft: '0 8px 30px rgba(217, 138, 156, 0.12)',
+            soft: '0 8px 30px rgba(217, 138, 156, 0.14)',
             card: '0 4px 20px rgba(74, 66, 68, 0.05)'
           }
         }
@@ -94,7 +94,6 @@
     function openLineBooking(presetMessage) {
       const text = encodeURIComponent(presetMessage || "您好，我想預約 SFei 舒菲美學的服務！");
       if (SFEI_LINE_URL.includes("YOUR_LINE_ID")) {
-        // 尚未設定真實 LINE ID 時，自動複製預約訊息並提示
         navigator.clipboard?.writeText(presetMessage || "您好，我想預約 SFei 舒菲美學的服務！");
         showToast("已複製預約訊息！請在程式碼上方填入您的真實 LINE 官方帳號網址即可直接跳轉。");
         return;
@@ -113,12 +112,12 @@
         <span class="text-xs font-serif text-muted tracking-widest ml-1">舒菲美學</span>
       </a>
       <nav class="hidden sm:flex items-center gap-5 text-xs tracking-wider text-ink/80">
-        <a href="#pricing" class="hover:text-rose transition">價目表</a>
+        <a href="#promo" class="text-roseDark font-medium hover:text-rose transition">12月優惠</a>
+        <a href="#pricing" class="hover:text-rose transition">全項目價目</a>
         <a href="#notices" class="hover:text-rose transition">預約與須知</a>
-        <a href="#portfolio" class="hover:text-rose transition">作品與社群</a>
         <a href="#location" class="hover:text-rose transition">交通位置</a>
       </nav>
-      <button onclick="openLineBooking('您好，我想諮詢並預約 SFei 舒菲美學的服務！')"
+      <button onclick="openLineBooking('您好，我想預約 SFei 舒菲美學的 12 月年終優惠活動！')"
         class="bg-rose hover:bg-roseDark text-white text-xs px-3.5 py-1.5 rounded-full shadow-sm transition flex items-center gap-1">
         <span>♡</span><span>立即預約</span>
       </button>
@@ -128,14 +127,13 @@
   <!-- 主容器（手機單欄閱讀最佳化寬度） -->
   <main id="top" class="max-w-3xl mx-auto px-4 pt-6 space-y-12">
 
-    <!-- 1. 首頁主視覺 Hero（延續 LINE 水彩花圈風格） -->
+    <!-- 1. 首頁主視覺 Hero -->
     <section class="relative bg-white/85 rounded-3xl p-6 sm:p-10 border border-rose/20 shadow-soft text-center overflow-hidden">
-      <!-- 柔彩裝飾光暈 -->
       <div class="absolute -top-12 -left-12 w-36 h-36 rounded-full bg-blush/80 blur-2xl pointer-events-none"></div>
       <div class="absolute -bottom-12 -right-12 w-36 h-36 rounded-full bg-sageLight/90 blur-2xl pointer-events-none"></div>
 
       <!-- 水彩花圈 SVG Logo -->
-      <div class="relative w-36 h-36 mx-auto mb-3 flex items-center justify-center">
+      <div class="relative w-32 h-32 mx-auto mb-3 flex items-center justify-center">
         <svg viewBox="0 0 200 200" class="w-full h-full">
           <defs>
             <linearGradient id="wreathGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -146,7 +144,6 @@
           </defs>
           <circle cx="100" cy="100" r="82" fill="none" stroke="url(#wreathGrad)" stroke-width="2" stroke-dasharray="4 3" />
           <circle cx="100" cy="100" r="74" fill="#FDF9F8" stroke="#F3D1DA" stroke-width="1" />
-          <!-- 點綴小花與葉片 -->
           <circle cx="42" cy="52" r="6" fill="#F6C1CE" opacity="0.85" />
           <circle cx="34" cy="66" r="4.5" fill="#D5E5D6" opacity="0.9" />
           <circle cx="158" cy="50" r="5.5" fill="#F2D7A6" opacity="0.85" />
@@ -158,12 +155,12 @@
         </svg>
         <div class="absolute inset-0 flex flex-col items-center justify-center">
           <span class="text-rose text-xs leading-none mb-0.5">✦</span>
-          <span class="font-logo text-4xl italic font-semibold text-ink tracking-wide">SFei</span>
+          <span class="font-logo text-3xl sm:text-4xl italic font-semibold text-ink tracking-wide">SFei</span>
           <span class="text-[11px] font-serif text-muted tracking-[0.2em] mt-0.5">舒菲美學</span>
         </div>
       </div>
 
-      <p class="text-xs text-roseDark tracking-widest font-medium mb-1">高雄・採完全預約制私人美學空間</p>
+      <p class="text-xs text-roseDark tracking-widest font-medium mb-1">高雄總圖對面・採完全預約制私人美學空間</p>
       <h1 class="font-serif text-xl sm:text-2xl font-medium text-ink leading-relaxed mb-3">
         半永久霧眉・日式美睫嫁接・精油溫感放鬆
       </h1>
@@ -171,46 +168,132 @@
         一人一組拋棄式衛生耗材，為您量身打造原生感素顏眉型、輕盈自然美睫與舒壓芳療時光。
       </p>
 
-      <!-- 新客優惠標籤 -->
-      <div class="inline-flex items-center gap-2 bg-blush/90 border border-rose/30 text-roseDark text-xs px-4 py-1.5 rounded-full mb-6">
-        <span>✨</span>
-        <span class="font-medium">新客限定｜紋繡及美睫嫁接可享 9 折優惠</span>
-      </div>
-
-      <!-- 六宮格快速導覽（對應 LINE 圖文選單） -->
+      <!-- 六宮格快速導覽 -->
       <div class="grid grid-cols-3 gap-2 sm:gap-3 max-w-lg mx-auto text-xs">
-        <a href="#notices" class="bg-cream hover:bg-blush/60 border border-rose/20 rounded-2xl py-3 px-2 transition flex flex-col items-center gap-1">
-          <span class="text-rose text-sm">📋</span>
-          <span class="font-medium text-ink">預約須知</span>
+        <a href="#promo" class="bg-blush/90 hover:bg-blush border border-rose/30 rounded-2xl py-3 px-2 transition flex flex-col items-center gap-1">
+          <span class="text-rose text-sm">🎄</span>
+          <span class="font-semibold text-roseDark">12月年終優惠</span>
         </a>
         <a href="#pricing" class="bg-cream hover:bg-blush/60 border border-rose/20 rounded-2xl py-3 px-2 transition flex flex-col items-center gap-1">
           <span class="text-rose text-sm">💎</span>
-          <span class="font-medium text-ink">價目與優惠</span>
+          <span class="font-medium text-ink">全項目價目</span>
         </a>
-        <a href="#portfolio" class="bg-cream hover:bg-blush/60 border border-rose/20 rounded-2xl py-3 px-2 transition flex flex-col items-center gap-1">
-          <span class="text-rose text-sm">🌸</span>
-          <span class="font-medium text-ink">作品與社群</span>
+        <a href="#notices" class="bg-cream hover:bg-blush/60 border border-rose/20 rounded-2xl py-3 px-2 transition flex flex-col items-center gap-1">
+          <span class="text-rose text-sm">📋</span>
+          <span class="font-medium text-ink">預約須知</span>
         </a>
         <a href="#location" class="bg-cream hover:bg-blush/60 border border-rose/20 rounded-2xl py-3 px-2 transition flex flex-col items-center gap-1">
           <span class="text-sage text-sm">📍</span>
           <span class="font-medium text-ink">交通位置</span>
         </a>
-        <a href="#process" class="bg-cream hover:bg-blush/60 border border-rose/20 rounded-2xl py-3 px-2 transition flex flex-col items-center gap-1">
-          <span class="text-sage text-sm">⏳</span>
-          <span class="font-medium text-ink">操作與補色</span>
+        <a href="#portfolio" class="bg-cream hover:bg-blush/60 border border-rose/20 rounded-2xl py-3 px-2 transition flex flex-col items-center gap-1">
+          <span class="text-sage text-sm">📸</span>
+          <span class="font-medium text-ink">IG / 粉專作品</span>
         </a>
-        <button onclick="openLineBooking('您好，我想查詢近期可預約時段！')" class="bg-rose text-white hover:bg-roseDark rounded-2xl py-3 px-2 transition flex flex-col items-center gap-1 shadow-sm">
+        <button onclick="openLineBooking('您好，我想查詢 12 月年終優惠的可預約時段！')" class="bg-rose text-white hover:bg-roseDark rounded-2xl py-3 px-2 transition flex flex-col items-center gap-1 shadow-sm">
           <span class="text-sm">💬</span>
           <span class="font-medium">查詢空檔</span>
         </button>
       </div>
     </section>
 
-    <!-- 2. 完整服務與價目表 -->
+    <!-- 2. 12月年終優惠活動（置頂醒目看板） -->
+    <section id="promo" class="scroll-mt-16">
+      <div class="relative bg-gradient-to-br from-white via-blush/50 to-amber-50/60 rounded-3xl p-5 sm:p-8 border-2 border-rose/35 shadow-soft overflow-hidden">
+        <!-- 右上角限定徽章 -->
+        <div class="flex flex-col items-center text-center mb-5">
+          <span class="inline-flex items-center gap-1.5 bg-rose text-white text-[11px] font-medium px-3.5 py-1 rounded-full tracking-wider shadow-sm mb-2">
+            <span>🎄</span><span>DECEMBER YEAR-END SPECIAL・額滿為止</span>
+          </span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-ink tracking-wide">
+            12 月年終優惠活動
+          </h2>
+          <p class="text-xs text-roseDark mt-1 font-medium">✨ 以上半永久紋繡項目皆含「三個月內免費補色」</p>
+        </div>
+
+        <!-- 優惠方案價目卡片 -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
+          <!-- 方案 1 -->
+          <div class="bg-white/95 rounded-2xl p-4 border border-rose/20 flex items-center justify-between shadow-sm">
+            <div>
+              <span class="text-[10px] text-roseDark bg-blush px-2 py-0.5 rounded-full">人氣首選</span>
+              <h3 class="font-serif text-base font-semibold text-ink mt-1">柔霧眉</h3>
+              <p class="text-[11px] text-muted line-through">原價 $3,999</p>
+            </div>
+            <div class="text-right">
+              <p class="font-serif text-2xl font-bold text-roseDark">$2,500</p>
+              <button onclick="openLineBooking('您好，我想預約【12月年終優惠－柔霧眉 $2500】！')"
+                class="mt-1 bg-rose hover:bg-roseDark text-white text-[11px] px-3 py-1 rounded-full transition">
+                搶先預約
+              </button>
+            </div>
+          </div>
+
+          <!-- 方案 2 -->
+          <div class="bg-white/95 rounded-2xl p-4 border border-rose/20 flex items-center justify-between shadow-sm">
+            <div>
+              <span class="text-[10px] text-gold bg-amber-50 px-2 py-0.5 rounded-full">超值組合</span>
+              <h3 class="font-serif text-base font-semibold text-ink mt-1">柔霧眉 ＋ 美瞳線</h3>
+              <p class="text-[11px] text-muted line-through">原價 $6,598</p>
+            </div>
+            <div class="text-right">
+              <p class="font-serif text-2xl font-bold text-roseDark">$3,999</p>
+              <button onclick="openLineBooking('您好，我想預約【12月年終優惠－柔霧眉＋美瞳線 $3999】！')"
+                class="mt-1 bg-rose hover:bg-roseDark text-white text-[11px] px-3 py-1 rounded-full transition">
+                搶先預約
+              </button>
+            </div>
+          </div>
+
+          <!-- 方案 3 -->
+          <div class="bg-white/95 rounded-2xl p-4 border border-rose/20 flex items-center justify-between shadow-sm">
+            <div>
+              <span class="text-[10px] text-roseDark bg-blush px-2 py-0.5 rounded-full">限量招募</span>
+              <h3 class="font-serif text-base font-semibold text-ink mt-1">歐式霧唇麻豆價</h3>
+              <p class="text-[11px] text-muted line-through">原價 $3,999</p>
+            </div>
+            <div class="text-right">
+              <p class="font-serif text-2xl font-bold text-roseDark">$1,500</p>
+              <button onclick="openLineBooking('您好，我想預約【12月年終優惠－歐式霧唇麻豆價 $1500】！')"
+                class="mt-1 bg-rose hover:bg-roseDark text-white text-[11px] px-3 py-1 rounded-full transition">
+                搶先預約
+              </button>
+            </div>
+          </div>
+
+          <!-- 方案 4 -->
+          <div class="bg-white/95 rounded-2xl p-4 border border-sage/30 flex items-center justify-between shadow-sm">
+            <div>
+              <span class="text-[10px] text-sage bg-sageLight px-2 py-0.5 rounded-full">美睫體驗</span>
+              <h3 class="font-serif text-base font-semibold text-ink mt-1">角蛋白（體驗價）</h3>
+              <p class="text-[11px] text-muted line-through">原價 $799</p>
+            </div>
+            <div class="text-right">
+              <p class="font-serif text-2xl font-bold text-sage">$599</p>
+              <button onclick="openLineBooking('您好，我想預約【12月年終優惠－角蛋白體驗價 $599】！')"
+                class="mt-1 bg-sage hover:opacity-90 text-white text-[11px] px-3 py-1 rounded-full transition">
+                搶先預約
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12月活動專屬注意事項 -->
+        <div class="bg-white/90 rounded-2xl p-4 border border-rose/20 text-xs text-ink/90 space-y-1.5">
+          <p class="font-semibold text-roseDark mb-1">♥ 12 月優惠活動預約小叮嚀：</p>
+          <p>• 私訊 LINE、IG 或臉書預約，<strong>名額額滿為止</strong>。</p>
+          <p>• 若已預約需改期或取消，請於 <strong>施作前 3 日</strong> 提早告知，以利安排。</p>
+          <p>• 霧唇及霧眉需配合久躺 <strong>3～5 小時</strong>，趕時間者請勿預約。</p>
+          <p>• 優惠活動作品 <strong>須可同意照相 PO IG 及臉書</strong>。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 完整服務與原價目表 -->
     <section id="pricing" class="scroll-mt-16 space-y-5">
       <div class="text-center">
         <p class="font-logo italic text-rose text-base">Service & Price List</p>
-        <h2 class="font-serif text-xl sm:text-2xl font-medium text-ink">服務項目與價目表</h2>
+        <h2 class="font-serif text-xl sm:text-2xl font-medium text-ink">常態服務項目與價目表</h2>
         <div class="heart-divider my-2 text-xs">♡</div>
       </div>
 
@@ -221,38 +304,38 @@
             <span class="text-[11px] text-roseDark bg-blush px-2.5 py-0.5 rounded-full">即刻美顏</span>
             <h3 class="font-serif text-lg font-medium text-ink mt-1">半永久紋繡系列</h3>
           </div>
-          <span class="text-xs text-muted">原價標示</span>
+          <span class="text-xs text-muted">常態原價</span>
         </div>
 
         <ul class="divide-y divide-rose/10 text-sm">
           <li class="py-3 flex items-center justify-between">
             <div>
               <p class="font-medium text-ink">訂製柔霧眉</p>
-              <p class="text-xs text-muted mt-0.5">客製化眉型設計・操作約 2.5～3 小時</p>
+              <p class="text-xs text-muted mt-0.5">客製化眉型設計・含三個月內免費補色</p>
             </div>
             <div class="text-right">
-              <span class="font-serif text-lg font-semibold text-roseDark">$3,999</span>
-              <button onclick="openLineBooking('您好，我想預約【訂製柔霧眉 $3999】，請問近期可預約時段？')" class="block text-[11px] text-rose underline mt-0.5">預約此項</button>
+              <span class="font-serif text-lg font-semibold text-ink">$3,999</span>
+              <span class="block text-[10px] text-roseDark">12月優惠 $2,500</span>
             </div>
           </li>
           <li class="py-3 flex items-center justify-between">
             <div>
               <p class="font-medium text-ink">美瞳內眼線</p>
-              <p class="text-xs text-muted mt-0.5">自然放大雙眼・素顏也有神</p>
+              <p class="text-xs text-muted mt-0.5">自然放大雙眼・含三個月內免費補色</p>
             </div>
             <div class="text-right">
-              <span class="font-serif text-lg font-semibold text-roseDark">$2,599</span>
+              <span class="font-serif text-lg font-semibold text-ink">$2,599</span>
               <button onclick="openLineBooking('您好，我想預約【美瞳內眼線 $2599】，請問近期可預約時段？')" class="block text-[11px] text-rose underline mt-0.5">預約此項</button>
             </div>
           </li>
           <li class="py-3 flex items-center justify-between">
             <div>
               <p class="font-medium text-ink">歐式好氣色霧唇</p>
-              <p class="text-xs text-muted mt-0.5">改善暗沉唇色・呈現粉嫩自然水潤感</p>
+              <p class="text-xs text-muted mt-0.5">改善暗沉唇色・含三個月內免費補色</p>
             </div>
             <div class="text-right">
-              <span class="font-serif text-lg font-semibold text-roseDark">$3,999</span>
-              <button onclick="openLineBooking('您好，我想預約【歐式好氣色霧唇 $3999】，請問近期可預約時段？')" class="block text-[11px] text-rose underline mt-0.5">預約此項</button>
+              <span class="font-serif text-lg font-semibold text-ink">$3,999</span>
+              <span class="block text-[10px] text-roseDark">12月麻豆價 $1,500</span>
             </div>
           </li>
           <li class="py-3 flex items-center justify-between">
@@ -265,9 +348,9 @@
         </ul>
 
         <div class="mt-4 bg-sageLight/80 rounded-2xl p-3.5 text-xs text-ink/90 space-y-1">
-          <p class="font-medium text-sage">🌿 紋繡專屬保障與優惠</p>
-          <p>• 以上半永久紋繡均含 <strong>免費補色乙次</strong>（2～3 個月內回店補色）。</p>
-          <p>• 紋繡及美睫嫁接 <strong>新客可享 9 折優惠</strong>。</p>
+          <p class="font-medium text-sage">🌿 紋繡專屬保障與新客優惠</p>
+          <p>• 以上半永久紋繡均含 <strong>三個月內免費補色乙次</strong>。</p>
+          <p>• 常態價紋繡及美睫嫁接 <strong>新客可享 9 折優惠</strong>（優惠活動不併用）。</p>
         </div>
       </div>
 
@@ -315,11 +398,11 @@
           <li class="py-3 flex items-center justify-between">
             <div>
               <p class="font-medium text-ink">睫毛管理（角蛋白）</p>
-              <p class="text-xs text-roseDark font-medium mt-0.5">✨ 包堂享買 3 送 1 優惠</p>
+              <p class="text-xs text-roseDark font-medium mt-0.5">✨ 12月體驗價 $599｜包堂享買 3 送 1</p>
             </div>
             <div class="text-right">
               <span class="font-serif text-lg font-semibold text-ink">$799</span>
-              <button onclick="openLineBooking('您好，我想預約【睫毛管理（角蛋白）$799】')" class="block text-[11px] text-sage underline mt-0.5">預約此項</button>
+              <button onclick="openLineBooking('您好，我想預約【睫毛管理（角蛋白）】')" class="block text-[11px] text-sage underline mt-0.5">預約此項</button>
             </div>
           </li>
         </ul>
@@ -357,7 +440,7 @@
       </div>
     </section>
 
-    <!-- 3. 預約須知・改眉・補色・操作流程・付款方式（手機頁籤切換） -->
+    <!-- 4. 預約須知・改眉・補色・操作流程・付款方式（手機頁籤切換） -->
     <section id="notices" class="scroll-mt-16 space-y-4">
       <div class="text-center">
         <p class="font-logo italic text-rose text-base">Booking & Care Guide</p>
@@ -390,7 +473,7 @@
           <ul class="space-y-3 text-xs sm:text-sm text-ink/90">
             <li class="bg-cream p-3 rounded-2xl">
               <p class="font-medium text-ink">1. 採完全預約制</p>
-              <p class="text-xs text-muted mt-0.5">請透過官方 LINE 或粉專私訊預約，未預約或未預約成功請勿自行前往。</p>
+              <p class="text-xs text-muted mt-0.5">請透過官方 LINE、IG 或粉專私訊預約，未預約或未預約成功請勿自行前往。</p>
             </li>
             <li class="bg-cream p-3 rounded-2xl">
               <p class="font-medium text-ink">2. 匯款定金才算預約成功</p>
@@ -432,7 +515,7 @@
       <div id="tab-steps" class="tab-panel hidden bg-white/90 rounded-3xl p-5 sm:p-7 border border-rose/20 shadow-card">
         <div class="flex items-center justify-between mb-4">
           <h3 class="font-serif text-base font-semibold text-ink">霧眉操作過程</h3>
-          <span class="text-xs bg-blush text-roseDark px-3 py-1 rounded-full font-medium">全程約 2.5～3 小時</span>
+          <span class="text-xs bg-blush text-roseDark px-3 py-1 rounded-full font-medium">約 2.5～5 小時（依項目）</span>
         </div>
         <ol class="space-y-3 text-xs sm:text-sm">
           <li class="flex gap-3 items-start bg-cream p-3 rounded-2xl">
@@ -453,7 +536,7 @@
             <span class="w-6 h-6 rounded-full bg-rose text-white text-xs flex items-center justify-center shrink-0 mt-0.5">3</span>
             <div>
               <p class="font-medium text-ink">操作中</p>
-              <p class="text-xs text-muted mt-0.5">過程溫和舒適，安心休息小睡、等著變美。</p>
+              <p class="text-xs text-muted mt-0.5">過程溫和舒適，安心休息小睡、等著變美（趕時間者勿約）。</p>
             </div>
           </li>
           <li class="flex gap-3 items-start bg-cream p-3 rounded-2xl">
@@ -518,7 +601,7 @@
       </div>
     </section>
 
-    <!-- 4. 作品與社群連結 -->
+    <!-- 5. 作品與社群連結 -->
     <section id="portfolio" class="scroll-mt-16 space-y-4">
       <div class="text-center">
         <p class="font-logo italic text-rose text-base">Portfolio & Social</p>
@@ -528,7 +611,7 @@
 
       <div class="bg-white/90 rounded-3xl p-6 border border-rose/20 shadow-card text-center space-y-4">
         <p class="text-xs sm:text-sm text-muted leading-relaxed max-w-md mx-auto">
-          更多霧眉留色實拍、日式美睫款式與本月限時釋出空檔，歡迎追蹤我們的 Instagram 與 Facebook 專頁！
+          更多霧眉留色實拍、日式美睫款式與 12 月限時釋出空檔，歡迎追蹤我們的 Instagram 與 Facebook 專頁！
         </p>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-md mx-auto">
@@ -545,7 +628,7 @@
       </div>
     </section>
 
-    <!-- 5. 工作室位置與交通資訊 -->
+    <!-- 6. 工作室位置與交通資訊 -->
     <section id="location" class="scroll-mt-16 space-y-4">
       <div class="text-center">
         <p class="font-logo italic text-rose text-base">Location & Access</p>
@@ -556,8 +639,11 @@
       <div class="bg-white/90 rounded-3xl p-5 sm:p-7 border border-sage/25 shadow-card space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-sage/15 pb-4">
           <div>
-            <span class="text-[11px] text-sage bg-sageLight px-2.5 py-0.5 rounded-full">高雄苓雅區・三多商圈</span>
-            <h3 class="font-serif text-base sm:text-lg font-medium text-ink mt-1.5">
+            <div class="flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] text-sage bg-sageLight px-2.5 py-0.5 rounded-full">高雄苓雅區・三多商圈</span>
+              <span class="text-[11px] text-roseDark bg-blush px-2.5 py-0.5 rounded-full font-medium">📍 地點：高雄總圖對面</span>
+            </div>
+            <h3 class="font-serif text-base sm:text-lg font-medium text-ink mt-2">
               高雄市苓雅區新光路 54 號（懿髮廊 2 樓）
             </h3>
             <p class="text-xs text-muted mt-1 flex items-center gap-1">
@@ -583,7 +669,7 @@
         </div>
 
         <p class="text-[11px] text-muted text-center">
-          ※ 採完全預約制，抵達一樓「懿髮廊」後請上 2 樓或傳 LINE 通知我們為您開門。
+          ※ 採完全預約制，抵達一樓「懿髮廊」後請上 2 樓或傳 LINE／IG 通知我們為您開門。
         </p>
       </div>
     </section>
@@ -593,7 +679,7 @@
   <!-- 頁尾 -->
   <footer class="max-w-3xl mx-auto px-4 pt-10 pb-6 text-center text-xs text-muted space-y-1">
     <p class="font-logo text-lg text-ink">✦ SFei 舒菲美學</p>
-    <p>高雄市苓雅區新光路 54 號（懿髮廊 2 樓）｜IG: @sfei_studio</p>
+    <p>高雄市苓雅區新光路 54 號（懿髮廊 2 樓｜高雄總圖對面）｜IG: @sfei_studio</p>
     <p class="text-[11px] opacity-75 pt-1">© SFei Studio. All Rights Reserved.</p>
   </footer>
 
@@ -604,9 +690,9 @@
         class="flex-1 bg-cream border border-rose/25 text-ink text-xs font-medium py-2.5 rounded-full text-center">
         📍 地圖導航
       </a>
-      <button onclick="openLineBooking('您好，我想預約 SFei 舒菲美學的服務，請問近期可預約時段？')"
+      <button onclick="openLineBooking('您好，我想預約 SFei 舒菲美學的 12 月年終優惠活動！')"
         class="flex-[2] bg-rose text-white text-xs font-medium py-2.5 rounded-full shadow-sm flex items-center justify-center gap-1.5">
-        <span>♡</span><span>立即預約 LINE 官方帳號</span>
+        <span>♡</span><span>立即預約 12月優惠</span>
       </button>
     </div>
   </div>
@@ -636,3 +722,4 @@
   </script>
 </body>
 </html>
+   
