@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant" class="scroll-smooth">
+<html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,79 +13,320 @@
   <meta property="og:url" content="https://sfei-studio.netlify.app/" />
   <meta property="og:image" content="https://sfei-studio.netlify.app/og-cover.jpg" />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            cream: '#FDF9F8',
-            blush: '#F9ECEE',
-            rose: '#D98A9C',
-            roseDark: '#B86B7E',
-            sage: '#8FA893',
-            sageLight: '#EEF4EF',
-            gold: '#C5A065',
-            ink: '#4A4244',
-            muted: '#877B7E'
-          },
-          fontFamily: {
-            serif: ['"Noto Serif TC"', 'serif'],
-            sans: ['"Noto Sans TC"', 'sans-serif'],
-            logo: ['"Cormorant Garamond"', 'serif']
-          },
-          boxShadow: {
-            soft: '0 8px 30px rgba(217, 138, 156, 0.14)',
-            card: '0 4px 20px rgba(74, 66, 68, 0.05)'
-          }
-        }
-      }
-    }
-  </script>
-
   <style>
+    :root {
+      --cream: #FDF9F8;
+      --blush: #F9ECEE;
+      --rose: #D98A9C;
+      --rose-dark: #B86B7E;
+      --sage: #7E9A82;
+      --sage-light: #EEF4EF;
+      --gold: #B99252;
+      --ink: #4A4244;
+      --muted: #7F7376;
+      --line: #EED8DE;
+      --shadow: 0 8px 28px rgba(217, 138, 156, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      background-color: #FDF9F8;
-      color: #4A4244;
-      font-family: "Noto Sans TC", sans-serif;
+      margin: 0;
+      padding: 0 0 88px;
+      font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+      color: var(--ink);
+      background-color: var(--cream);
       background-image:
         radial-gradient(circle at 12% 10%, rgba(249, 236, 238, 0.9) 0%, transparent 38%),
         radial-gradient(circle at 88% 28%, rgba(238, 244, 239, 0.85) 0%, transparent 42%),
         radial-gradient(circle at 20% 75%, rgba(249, 236, 238, 0.7) 0%, transparent 40%);
+      line-height: 1.6;
     }
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
+
+    a {
+      color: inherit;
+      text-decoration: none;
     }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
     }
-    .heart-divider {
+
+    /* 頂部導覽列 */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(253, 249, 248, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 10px 16px;
       display: flex;
       align-items: center;
-      justify-content: center;
+      justify-content: space-between;
       gap: 10px;
-      color: #D98A9C;
     }
-    .heart-divider::before,
-    .heart-divider::after {
-      content: "";
-      height: 1px;
-      width: 42px;
-      background: linear-gradient(90deg, transparent, #E4B4C0, transparent);
-    }
-  </style>
-</head>
-<body class="antialiased selection:bg-blush selection:text-roseDark pb-24 md:pb-12">
 
-  <!-- ====== 工作室設定區（已綁定正式 LINE 官方帳號 @877kiykm） ====== -->
-  <script>
-    const SFEI_LINE_URL = "https://line.me/R/ti/p/@877kiykm";
-    const SFEI_IG_URL = "https://www.instagram.com/sfei_studio/";
-    const SFEI_MAP_URL = "
+    .brand-link {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .brand-en {
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .brand-zh {
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 2px;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 18px;
+      font-size: 13px;
+      color: var(--ink);
+    }
+
+    .nav-links a:hover {
+      color: var(--rose-dark);
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: var(--rose);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-pill:hover {
+      background: var(--rose-dark);
+    }
+
+    .btn-pill:active {
+      transform: scale(0.98);
+    }
+
+    /* 主容器 */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 20px 16px 0;
+    }
+
+    .section-block {
+      margin-bottom: 40px;
+      scroll-margin-top: 68px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 22px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    /* 首頁主視覺 */
+    .hero {
+      text-align: center;
+      padding: 28px 18px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .wreath {
+      width: 124px;
+      height: 124px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      border: 2px dashed var(--rose);
+      background: linear-gradient(135deg, #FFFDFC 0%, var(--blush) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 6px rgba(238, 244, 239, 0.75);
+    }
+
+    .wreath-en {
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--ink);
+    }
+
+    .wreath-zh {
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    .hero-tag {
+      font-size: 12px;
+      color: var(--rose-dark);
+      font-weight: 600;
+      letter-spacing: 1px;
+      margin: 6px 0 4px;
+    }
+
+    .hero-title {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+
+    .hero-desc {
+      font-size: 13px;
+      color: var(--muted);
+      max-width: 460px;
+      margin: 0 auto 18px;
+    }
+
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .quick-item {
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 10px 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .quick-item.promo-highlight {
+      background: var(--blush);
+      border-color: var(--rose);
+      color: var(--rose-dark);
+    }
+
+    .quick-item.cta-item {
+      background: var(--rose);
+      border-color: var(--rose);
+      color: #fff;
+    }
+
+    /* 標題列 */
+    .sec-head {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .sec-sub {
+      font-family: Georgia, "Times New Roman", serif;
+      font-style: italic;
+      color: var(--rose);
+      font-size: 15px;
+      margin: 0;
+    }
+
+    .sec-title {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 2px 0 6px;
+      color: var(--ink);
+    }
+
+    .sec-heart {
+      color: var(--rose);
+      font-size: 12px;
+      letter-spacing: 8px;
+    }
+
+    /* 12月年終優惠區塊 */
+    .promo-box {
+      background: linear-gradient(145deg, #FFFFFF 0%, #FDF2F4 60%, #FFF9EE 100%);
+      border: 2px solid rgba(217, 138, 156, 0.45);
+      border-radius: 26px;
+      padding: 22px 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .promo-badge {
+      display: inline-block;
+      background: var(--rose);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .promo-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .promo-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .promo-tag {
+      display: inline-block;
+      font-size: 10px;
+      background: var(--blush);
+      color: var(--rose-dark);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .promo-name {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 4px 0 2px;
+    }
+
+    .promo-old {
+      font-size:
