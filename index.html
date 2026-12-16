@@ -1,887 +1,194 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SFei 舒菲美學｜高雄紋繡・霧眉・美睫・芳療（完全預約制）</title>
-  <meta name="description" content="SFei 舒菲美學位於高雄苓雅區新光路54號2樓（高雄總圖對面），提供日系自然柔霧眉、美瞳線、歐式霧唇、角蛋白美睫與舒壓芳療，採完全預約制。" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@500;600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg-cream: #FDF9F8;
-      --bg-blush: #F9ECEE;
-      --bg-card: #FFFFFF;
-      --rose-main: #D98A9C;
-      --rose-dark: #B96B7D;
-      --rose-light: #F3DCE1;
-      --sage: #8FA893;
-      --gold: #C5A065;
-      --text-main: #4A4244;
-      --text-muted: #7D7275;
-      --border-soft: #EED8DE;
-      --shadow-soft: 0 10px 30px rgba(217, 138, 156, 0.12);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-cream);
-      color: var(--text-main);
-      line-height: 1.75;
-      overflow-x: hidden;
-    }
-
-    h1, h2, h3, .serif {
-      font-family: 'Noto Serif TC', serif;
-    }
-
-    .en-sub {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
-      color: var(--rose-main);
-      font-size: 1.15rem;
-      letter-spacing: 0.08em;
-      display: block;
-      margin-bottom: 4px;
-    }
-
-    /* 導覽列 */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(253, 249, 248, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border-soft);
-    }
-
-    .nav-container {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--text-main);
-    }
-
-    .brand-en {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.75rem;
-      font-weight: 600;
-      color: var(--rose-dark);
-      letter-spacing: 0.05em;
-    }
-
-    .brand-zh {
-      font-family: 'Noto Serif TC', serif;
-      font-size: 1rem;
-      letter-spacing: 0.15em;
-      color: var(--text-main);
-    }
-
-    nav {
-      display: flex;
-      gap: 18px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: var(--text-main);
-      font-size: 0.92rem;
-      transition: color 0.2s;
-    }
-
-    nav a:hover {
-      color: var(--rose-dark);
-    }
-
-    .btn-line-nav {
-      background: var(--rose-main);
-      color: #fff !important;
-      padding: 7px 18px;
-      border-radius: 50px;
-      font-size: 0.88rem;
-      font-weight: 500;
-      box-shadow: 0 4px 12px rgba(217, 138, 156, 0.3);
-      transition: background 0.2s, transform 0.2s;
-    }
-
-    .btn-line-nav:hover {
-      background: var(--rose-dark);
-      transform: translateY(-1px);
-    }
-
-    /* Hero 視覺區 */
-    .hero {
-      background: linear-gradient(135deg, #FDF9F8 0%, #F9ECEE 100%);
-      padding: 72px 20px 64px;
-      text-align: center;
-      border-bottom: 1px solid var(--border-soft);
-    }
-
-    .hero-badge {
-      display: inline-block;
-      background: #fff;
-      border: 1px solid var(--border-soft);
-      color: var(--rose-dark);
-      padding: 5px 16px;
-      border-radius: 50px;
-      font-size: 0.85rem;
-      letter-spacing: 0.1em;
-      margin-bottom: 18px;
-    }
-
-    .hero h1 {
-      font-size: 2.15rem;
-      font-weight: 600;
-      color: var(--text-main);
-      letter-spacing: 0.08em;
-      margin-bottom: 14px;
-    }
-
-    .hero p {
-      max-width: 620px;
-      margin: 0 auto 28px;
-      color: var(--text-muted);
-      font-size: 1rem;
-    }
-
-    .hero-actions {
-      display: flex;
-      justify-content: center;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--rose-main);
-      color: #fff;
-      text-decoration: none;
-      padding: 13px 30px;
-      border-radius: 50px;
-      font-weight: 500;
-      letter-spacing: 0.05em;
-      box-shadow: 0 8px 20px rgba(217, 138, 156, 0.35);
-      transition: all 0.25s;
-    }
-
-    .btn-primary:hover {
-      background: var(--rose-dark);
-      transform: translateY(-2px);
-    }
-
-    .btn-outline {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: #fff;
-      color: var(--rose-dark);
-      border: 1px solid var(--rose-main);
-      text-decoration: none;
-      padding: 13px 28px;
-      border-radius: 50px;
-      font-weight: 500;
-      transition: all 0.25s;
-    }
-
-    .btn-outline:hover {
-      background: var(--bg-blush);
-    }
-
-    /* 通用區塊容器 */
-    section {
-      max-width: 1060px;
-      margin: 0 auto;
-      padding: 68px 20px;
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 42px;
-    }
-
-    .section-header h2 {
-      font-size: 1.75rem;
-      color: var(--text-main);
-      letter-spacing: 0.1em;
-      font-weight: 600;
-    }
-
-    .hearts-divider {
-      color: var(--rose-main);
-      font-size: 0.9rem;
-      letter-spacing: 12px;
-      margin-top: 10px;
-      opacity: 0.75;
-    }
-
-    /* 優惠方案卡片 */
-    .promo-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
-      gap: 22px;
-    }
-
-    .promo-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-soft);
-      border-radius: 20px;
-      padding: 28px 22px;
-      text-align: center;
-      box-shadow: var(--shadow-soft);
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.25s;
-    }
-
-    .promo-card:hover {
-      transform: translateY(-4px);
-    }
-
-    .promo-tag {
-      display: inline-block;
-      background: var(--bg-blush);
-      color: var(--rose-dark);
-      font-size: 0.78rem;
-      padding: 4px 12px;
-      border-radius: 50px;
-      margin-bottom: 12px;
-      font-weight: 500;
-    }
-
-    .promo-card h3 {
-      font-size: 1.25rem;
-      margin-bottom: 8px;
-      color: var(--text-main);
-    }
-
-    .promo-price {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 2.2rem;
-      font-weight: 600;
-      color: var(--rose-dark);
-      margin: 8px 0;
-    }
-
-    .promo-price span {
-      font-size: 1rem;
-      font-family: 'Noto Sans TC', sans-serif;
-      font-weight: 400;
-    }
-
-    .promo-desc {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-bottom: 20px;
-    }
-
-    .promo-btn {
-      display: block;
-      background: var(--bg-blush);
-      color: var(--rose-dark);
-      text-decoration: none;
-      padding: 10px 16px;
-      border-radius: 50px;
-      font-size: 0.9rem;
-      font-weight: 500;
-      transition: all 0.2s;
-    }
-
-    .promo-btn:hover {
-      background: var(--rose-main);
-      color: #fff;
-    }
-
-    /* 價目表區塊 */
-    .price-wrapper {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-    }
-
-    .price-box {
-      background: #fff;
-      border: 1px solid var(--border-soft);
-      border-radius: 20px;
-      padding: 28px;
-      box-shadow: var(--shadow-soft);
-    }
-
-    .price-box h3 {
-      color: var(--rose-dark);
-      font-size: 1.2rem;
-      border-bottom: 1px dashed var(--border-soft);
-      padding-bottom: 12px;
-      margin-bottom: 16px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .price-list {
-      list-style: none;
-    }
-
-    .price-list li {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      padding: 10px 0;
-      border-bottom: 1px solid #FAF2F4;
-      font-size: 0.95rem;
-    }
-
-    .price-list li:last-child {
-      border-bottom: none;
-    }
-
-    .item-note {
-      display: block;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
-
-    .item-cost {
-      font-weight: 500;
-      color: var(--rose-dark);
-      white-space: nowrap;
-      margin-left: 12px;
-    }
-
-    /* 預約須知四分頁區塊 */
-    .tabs-nav {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 28px;
-    }
-
-    .tab-btn {
-      background: #fff;
-      border: 1px solid var(--border-soft);
-      color: var(--text-main);
-      padding: 10px 24px;
-      border-radius: 50px;
-      font-size: 0.95rem;
-      font-family: 'Noto Sans TC', sans-serif;
-      cursor: pointer;
-      transition: all 0.25s;
-    }
-
-    .tab-btn:hover {
-      border-color: var(--rose-main);
-      color: var(--rose-dark);
-    }
-
-    .tab-btn.active {
-      background: var(--rose-main);
-      color: #fff;
-      border-color: var(--rose-main);
-      box-shadow: 0 4px 14px rgba(217, 138, 156, 0.35);
-    }
-
-    .tab-panel {
-      display: none;
-      background: #fff;
-      border: 1px solid var(--border-soft);
-      border-radius: 22px;
-      padding: 34px 30px;
-      box-shadow: var(--shadow-soft);
-      max-width: 820px;
-      margin: 0 auto;
-      animation: fadeIn 0.3s ease;
-    }
-
-    .tab-panel.active {
-      display: block;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .tab-panel h3 {
-      color: var(--rose-dark);
-      font-size: 1.25rem;
-      margin-bottom: 16px;
-      padding-bottom: 10px;
-      border-bottom: 1px dashed var(--border-soft);
-    }
-
-    .notice-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .notice-list li {
-      position: relative;
-      padding-left: 22px;
-      font-size: 0.95rem;
-      color: var(--text-main);
-    }
-
-    .notice-list li::before {
-      content: "♡";
-      position: absolute;
-      left: 0;
-      color: var(--rose-main);
-      font-weight: bold;
-    }
-
-    .highlight-box {
-      background: var(--bg-blush);
-      border-radius: 12px;
-      padding: 14px 18px;
-      margin-top: 16px;
-      font-size: 0.9rem;
-      color: var(--rose-dark);
-    }
-
-    /* 作品集與官方 LINE 區塊 */
-    .line-card {
-      background: #fff;
-      border: 1px solid var(--border-soft);
-      border-radius: 24px;
-      padding: 40px 26px;
-      text-align: center;
-      box-shadow: var(--shadow-soft);
-      max-width: 780px;
-      margin: 0 auto;
-    }
-
-    .qr-box {
-      display: inline-block;
-      padding: 16px;
-      background: var(--bg-cream);
-      border: 1px solid var(--border-soft);
-      border-radius: 20px;
-      margin: 22px 0 14px;
-    }
-
-    .qr-box img {
-      width: 185px;
-      height: 185px;
-      display: block;
-      border-radius: 10px;
-    }
-
-    .line-id-badge {
-      display: inline-block;
-      background: var(--bg-blush);
-      color: var(--rose-dark);
-      padding: 6px 18px;
-      border-radius: 50px;
-      font-weight: 500;
-      font-size: 0.95rem;
-      margin-bottom: 20px;
-    }
-
-    /* 交通位置區塊 */
-    .location-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.2fr;
-      gap: 28px;
-      background: #fff;
-      border: 1px solid var(--border-soft);
-      border-radius: 24px;
-      padding: 30px;
-      box-shadow: var(--shadow-soft);
-      align-items: center;
-    }
-
-    .location-info h3 {
-      font-size: 1.3rem;
-      color: var(--rose-dark);
-      margin-bottom: 14px;
-    }
-
-    .location-info p {
-      margin-bottom: 10px;
-      font-size: 0.95rem;
-    }
-
-    .map-frame {
-      width: 100%;
-      height: 290px;
-      border: 0;
-      border-radius: 16px;
-    }
-
-    /* 頁尾與手機懸浮按鈕 */
-    footer {
-      background: var(--bg-blush);
-      border-top: 1px solid var(--border-soft);
-      text-align: center;
-      padding: 34px 20px 84px;
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    .floating-line {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      z-index: 99;
-      background: #06C755;
-      color: #fff;
-      text-decoration: none;
-      padding: 12px 22px;
-      border-radius: 50px;
-      font-weight: 500;
-      font-size: 0.95rem;
-      box-shadow: 0 6px 20px rgba(6, 199, 85, 0.35);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      transition: transform 0.2s;
-    }
-
-    .floating-line:hover {
-      transform: translateY(-2px);
-    }
-
-    @media (max-width: 768px) {
-      .hero h1 { font-size: 1.7rem; }
-      .location-grid { grid-template-columns: 1fr; }
-      .tab-panel { padding: 24px 20px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SFei 舒菲美學｜高雄紋繡・霧眉・美睫・芳療</title>
+<style>
+:root{--bg:#FDF9F8;--blush:#F9ECEE;--rose:#D98A9C;--rose-d:#B96B7D;--text:#4A4244;--muted:#7D7275;--bd:#EED8DE}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{position:sticky;top:0;z-index:99;background:rgba(253,249,248,.95);border-bottom:1px solid var(--bd);padding:12px 20px}
+.nav{max-width:1040px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.brand{font-size:1.35rem;font-weight:700;color:var(--rose-d);text-decoration:none;letter-spacing:.08em}
+.nav-links{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.nav-links a{text-decoration:none;color:var(--text);font-size:.9rem}
+.btn-sm{background:var(--rose);color:#fff!important;padding:6px 16px;border-radius:50px}
+.hero{background:linear-gradient(135deg,#FDF9F8,#F9ECEE);padding:60px 20px;text-align:center;border-bottom:1px solid var(--bd)}
+.badge{display:inline-block;background:#fff;border:1px solid var(--bd);color:var(--rose-d);padding:4px 14px;border-radius:50px;font-size:.85rem;margin-bottom:14px}
+.hero h1{font-size:1.9rem;margin-bottom:12px;letter-spacing:.06em}
+.hero p{max-width:580px;margin:0 auto 24px;color:var(--muted)}
+.btn{display:inline-block;background:var(--rose);color:#fff;text-decoration:none;padding:12px 28px;border-radius:50px;font-weight:500;margin:4px}
+.btn-out{background:#fff;color:var(--rose-d);border:1px solid var(--rose)}
+section{max-width:1040px;margin:0 auto;padding:54px 20px}
+.sec-title{text-align:center;margin-bottom:32px}
+.sec-title small{color:var(--rose);font-style:italic;display:block;font-size:1rem}
+.sec-title h2{font-size:1.6rem;letter-spacing:.08em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:18px;padding:24px 20px;text-align:center;box-shadow:0 8px 24px rgba(217,138,156,.1);display:flex;flex-direction:column;justify-content:space-between}
+.tag{display:inline-block;background:var(--blush);color:var(--rose-d);font-size:.78rem;padding:3px 10px;border-radius:50px;margin-bottom:10px}
+.price{font-size:2rem;font-weight:700;color:var(--rose-d);margin:6px 0}
+.price span{font-size:.95rem;font-weight:400}
+.desc{font-size:.88rem;color:var(--muted);margin-bottom:16px}
+.card-btn{display:block;background:var(--blush);color:var(--rose-d);text-decoration:none;padding:9px;border-radius:50px;font-size:.9rem;font-weight:500}
+.card-btn:hover{background:var(--rose);color:#fff}
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.tab-btn{background:#fff;border:1px solid var(--bd);color:var(--text);padding:9px 20px;border-radius:50px;font-size:.92rem;cursor:pointer}
+.tab-btn.active{background:var(--rose);color:#fff;border-color:var(--rose)}
+.panel{display:none;background:#fff;border:1px solid var(--bd);border-radius:20px;padding:28px 24px;max-width:780px;margin:0 auto;box-shadow:0 8px 24px rgba(217,138,156,.1)}
+.panel.active{display:block}
+.panel h3{color:var(--rose-d);margin-bottom:14px;padding-bottom:8px;border-bottom:1px dashed var(--bd)}
+.panel ul{list-style:none}
+.panel li{padding:6px 0 6px 18px;position:relative;font-size:.94rem}
+.panel li::before{content:"♡";position:absolute;left:0;color:var(--rose)}
+.tip{background:var(--blush);color:var(--rose-d);padding:12px 16px;border-radius:12px;margin-top:14px;font-size:.88rem}
+.line-box{background:#fff;border:1px solid var(--bd);border-radius:22px;padding:34px 20px;text-align:center;max-width:720px;margin:0 auto}
+.qr{margin:18px auto;padding:12px;background:var(--bg);border:1px solid var(--bd);border-radius:16px;display:inline-block}
+.qr img{width:175px;height:175px;display:block}
+.loc{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;background:#fff;border:1px solid var(--bd);border-radius:22px;padding:26px;align-items:center}
+.loc p{margin-bottom:8px;font-size:.94rem}
+iframe{width:100%;height:260px;border:0;border-radius:14px}
+footer{background:var(--blush);text-align:center;padding:28px 20px 76px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--bd)}
+.float-line{position:fixed;bottom:18px;right:18px;background:#06C755;color:#fff;text-decoration:none;padding:11px 20px;border-radius:50px;font-weight:600;font-size:.92rem;box-shadow:0 6px 16px rgba(6,199,85,.35)}
+@media(max-width:768px){.loc{grid-template-columns:1fr}.hero h1{font-size:1.55rem}}
+</style>
 </head>
 <body>
 
-  <!-- 頂部導覽列 -->
-  <header>
-    <div class="nav-container">
-      <a href="#" class="brand">
-        <span class="brand-en">SFei</span>
-        <span class="brand-zh">舒菲美學</span>
-      </a>
-      <nav>
-        <a href="#promo">優惠方案</a>
-        <a href="#services">服務價目</a>
-        <a href="#notice">預約須知</a>
-        <a href="#line-booking">官方LINE</a>
-        <a href="#location">交通位置</a>
-        <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" rel="noopener" class="btn-line-nav">立即預約</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- 主視覺區 -->
-  <div class="hero">
-    <span class="hero-badge">高雄總圖對面 ・ 採完全預約制</span>
-    <h1>在溫柔靜謐的空間，遇見更美的自己</h1>
-    <p>專注日系自然感半永久紋繡、根根分明角蛋白美睫與深層舒壓芳療，為妳量身打造素顏也自信的精緻五官。</p>
-    <div class="hero-actions">
-      <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" rel="noopener" class="btn-primary">
-        加入官方 LINE 預約 / 查空檔
-      </a>
-      <a href="#promo" class="btn-outline">瀏覽最新優惠方案</a>
+<header>
+  <div class="nav">
+    <a href="#" class="brand">SFei 舒菲美學</a>
+    <div class="nav-links">
+      <a href="#promo">優惠方案</a>
+      <a href="#notice">預約須知</a>
+      <a href="#line">官方LINE</a>
+      <a href="#location">交通位置</a>
+      <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="btn-sm">立即預約</a>
     </div>
   </div>
+</header>
 
-  <!-- 優惠方案 -->
-  <section id="promo">
-    <div class="section-header">
-      <span class="en-sub">Special Offers</span>
-      <h2>限時優惠方案</h2>
-      <div class="hearts-divider">♡ ♡ ♡</div>
+<div class="hero">
+  <span class="badge">高雄總圖對面 ・ 採完全預約制</span>
+  <h1>在溫柔靜謐的空間，遇見更美的自己</h1>
+  <p>專注日系自然感半永久紋繡、根根分明角蛋白美睫與深層舒壓芳療，為妳量身打造素顏也自信的精緻五官。</p>
+  <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="btn">加入官方 LINE 預約 / 查空檔</a>
+  <a href="#promo" class="btn btn-out">瀏覽優惠方案</a>
+</div>
+
+<section id="promo">
+  <div class="sec-title"><small>Special Offers</small><h2>限時優惠方案</h2></div>
+  <div class="grid">
+    <div class="card">
+      <div><span class="tag">含三個月內免費補色</span><h3>日系自然柔霧眉</h3><div class="price"><span>NT$</span> 2,500</div><p class="desc">客製化眉型設計，呈現如眉粉輕刷般的柔和妝感。</p></div>
+      <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="card-btn">預約此方案</a>
     </div>
-
-    <div class="promo-grid">
-      <div class="promo-card">
-        <div>
-          <span class="promo-tag">人氣首選 ・ 含三個月內免費補色</span>
-          <h3>日系自然柔霧眉</h3>
-          <div class="promo-price"><span>NT$</span> 2,500</div>
-          <p class="promo-desc">客製化眉型設計，呈現如眉粉輕刷般的柔和妝感，無尷尬蠟筆小新期。</p>
-        </div>
-        <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" rel="noopener" class="promo-btn">預約此方案</a>
-      </div>
-
-      <div class="promo-card">
-        <div>
-          <span class="promo-tag">雙項目組合 ・ 含免費補色乙次</span>
-          <h3>柔霧眉 ＋ 美瞳線</h3>
-          <div class="promo-price"><span>NT$</span> 3,999</div>
-          <p class="promo-desc">眉眼同步精緻有神，隱藏式內眼線自然放大雙眼，素顏出門依然亮眼。</p>
-        </div>
-        <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" rel="noopener" class="promo-btn">預約此組合</a>
-      </div>
-
-      <div class="promo-card">
-        <div>
-          <span class="promo-tag">麻豆限定價 ・ 含免費補色乙次</span>
-          <h3>歐式粉嫩霧唇</h3>
-          <div class="promo-price"><span>NT$</span> 1,500</div>
-          <p class="promo-desc">改善唇色暗沉與蒼白無血色，打造水潤好氣色（需配合作品拍攝紀錄）。</p>
-        </div>
-        <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" rel="noopener" class="promo-btn">預約霧唇麻豆</a>
-      </div>
-
-      <div class="promo-card">
-        <div>
-          <span class="promo-tag">新手體驗價 ・ 約 1 小時完成</span>
-          <h3>角蛋白美睫護理</h3>
-          <div class="promo-price"><span>NT$</span> 599</div>
-          <p class="promo-desc">溫和拉提原生睫毛，自然捲翹不凌亂，省去每天夾睫毛與刷睫毛膏時間。</p>
-        </div>
-        <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" rel="noopener" class="promo-btn">預約角蛋白體驗</a>
-      </div>
+    <div class="card">
+      <div><span class="tag">雙項目組合 ・ 含免費補色</span><h3>柔霧眉 ＋ 美瞳線</h3><div class="price"><span>NT$</span> 3,999</div><p class="desc">眉眼同步精緻有神，隱藏式內眼線自然放大雙眼。</p></div>
+      <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="card-btn">預約此組合</a>
     </div>
-  </section>
-
-  <!-- 全項目服務價目 -->
-  <section id="services">
-    <div class="section-header">
-      <span class="en-sub">Service Menu</span>
-      <h2>全項目服務價目</h2>
-      <div class="hearts-divider">♡ ♡ ♡</div>
+    <div class="card">
+      <div><span class="tag">麻豆限定 ・ 含免費補色</span><h3>歐式粉嫩霧唇</h3><div class="price"><span>NT$</span> 1,500</div><p class="desc">改善唇色暗沉蒼白，打造水潤好氣色（需配合作品拍攝）。</p></div>
+      <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="card-btn">預約霧唇麻豆</a>
     </div>
-
-    <div class="price-wrapper">
-      <div class="price-box">
-        <h3>半永久紋繡美學 <span>含三個月內補色</span></h3>
-        <ul class="price-list">
-          <li>
-            <div>
-              <strong>日系柔霧眉</strong>
-              <span class="item-note">含眉型溝通設計、客製調色</span>
-            </div>
-            <span class="item-cost">優惠 $2,500</span>
-          </li>
-          <li>
-            <div>
-              <strong>隱形美瞳線</strong>
-              <span class="item-note">填補睫毛根部空隙，自然有神</span>
-            </div>
-            <span class="item-cost">合購更優惠</span>
-          </li>
-          <li>
-            <div>
-              <strong>歐式粉嫩霧唇</strong>
-              <span class="item-note">麻豆限定體驗專案</span>
-            </div>
-            <span class="item-cost">優惠 $1,500</span>
-          </li>
-        </ul>
-      </div>
-
-      <div class="price-box">
-        <h3>美睫護理與舒壓芳療 <span>採完全預約制</span></h3>
-        <ul class="price-list">
-          <li>
-            <div>
-              <strong>日式角蛋白美睫</strong>
-              <span class="item-note">滋養原生睫毛、自然捲翹</span>
-            </div>
-            <span class="item-cost">體驗 $599</span>
-          </li>
-          <li>
-            <div>
-              <strong>客製化美睫嫁接</strong>
-              <span class="item-note">自然款 / 濃密款（歡迎私訊諮詢）</span>
-            </div>
-            <span class="item-cost">私訊報價</span>
-          </li>
-          <li>
-            <div>
-              <strong>精油舒壓芳療課程</strong>
-              <span class="item-note">肩頸背深層放鬆、身心療癒</span>
-            </div>
-            <span class="item-cost">私訊報價</span>
-          </li>
-        </ul>
-      </div>
+    <div class="card">
+      <div><span class="tag">新手體驗 ・ 約 1 小時完成</span><h3>角蛋白美睫護理</h3><div class="price"><span>NT$</span> 599</div><p class="desc">溫和拉提原生睫毛，自然捲翹不凌亂，適合日常素顏。</p></div>
+      <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="card-btn">預約角蛋白體驗</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- 預約須知（四分頁互動卡片） -->
-  <section id="notice">
-    <div class="section-header">
-      <span class="en-sub">Booking &amp; Notice</span>
-      <h2>預約須知與常見說明</h2>
-      <div class="hearts-divider">♡ ♡ ♡</div>
+<section id="notice">
+  <div class="sec-title"><small>Booking &amp; Notice</small><h2>預約須知與常見說明</h2></div>
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab(this,'t1')">預約與付款</button>
+    <button class="tab-btn" onclick="showTab(this,'t2')">霧眉操作過程</button>
+    <button class="tab-btn" onclick="showTab(this,'t3')">補色說明</button>
+    <button class="tab-btn" onclick="showTab(this,'t4')">改眉須知</button>
+  </div>
+
+  <div id="t1" class="panel active">
+    <h3>預約方式與付款說明</h3>
+    <ul>
+      <li><strong>完全預約制：</strong>請提前透過官方 LINE（@877kiykm）預約時段，週日固定公休。</li>
+      <li><strong>定金保留規則：</strong>確認時段後請於指定時間內完成定金匯款，收到款項後才算正式保留時段（定金可全額折抵當日消費）。</li>
+      <li><strong>更改或取消：</strong>如需改期請於預約日前 3 天告知（可免費改期一次）；當日臨時取消或未到，定金恕不退還。</li>
+      <li><strong>現場付款方式：</strong>僅提供<strong>現金付款</strong>及<strong>銀行轉帳（ATM／網銀即時轉帳）</strong>，請於施作當日結清尾款。</li>
+    </ul>
+    <div class="tip">💡 工作室空間有限，恕不開放攜伴（含寵物與孩童），感謝您的體諒。</div>
+  </div>
+
+  <div id="t2" class="panel">
+    <h3>日系柔霧眉操作流程（約 3～4 小時）</h3>
+    <ul>
+      <li><strong>1. 眉型溝通設計：</strong>依臉型輪廓與日常妝容手繪設計眉型，確認滿意後才開始施作。</li>
+      <li><strong>2. 客製化調色：</strong>依髮色與膚色調配植物性安全色乳，避免後期變紅眉或藍灰眉。</li>
+      <li><strong>3. 無菌精細上色：</strong>全程使用一人一套拋棄式無菌針具，色澤自然通透。</li>
+      <li><strong>4. 術後照護教學：</strong>詳細說明修復期清潔與保濕方式，確保留色完整。</li>
+    </ul>
+    <div class="tip">⏰ 霧眉與霧唇操作時間約需 3～5 小時，趕時間者請勿預約。</div>
+  </div>
+
+  <div id="t3" class="panel">
+    <h3>三個月內免費補色服務說明</h3>
+    <ul>
+      <li><strong>免費補色期限：</strong>凡施作紋繡項目（柔霧眉、美瞳線、霧唇），皆贈送<strong>初次操作日起算三個月內免費補色乙次</strong>。</li>
+      <li><strong>最佳補色時機：</strong>建議於初次操作後滿 1 個月至 3 個月內主動私訊預約補色。</li>
+      <li><strong>逾期規則：</strong>超過三個月期限者視同放棄免費補色權益，後續補色需依現場單次補色收費。</li>
+    </ul>
+    <div class="tip">📅 建議初次施作完成後，即可先預約 1 個月後的補色時段。</div>
+  </div>
+
+  <div id="t4" class="panel">
+    <h3>舊底色改眉／改眼線／改唇重要須知</h3>
+    <ul>
+      <li><strong>務必先傳照片評估：</strong>若過去曾做過霧眉、飄眉、眼線或繡唇，<strong>預約前請務必先傳照片給老師評估</strong>，切勿直接匯款。</li>
+      <li><strong>照片拍攝標準：</strong>請使用<strong>手機原廠相機、關閉美顏與濾鏡</strong>，在光線充足處拍攝「正臉直視鏡頭」清晰素顏照。</li>
+      <li><strong>評估標準：</strong>若舊底色過深、過紅或超出理想範圍太多，可能需先雷射淡色後才能重新設計。</li>
+    </ul>
+    <div class="tip">📸 未事先提供照片評估而直接預約者，現場若無法直接覆蓋改眉恕無法施作。</div>
+  </div>
+</section>
+
+<section id="line">
+  <div class="sec-title"><small>Portfolio &amp; Official LINE</small><h2>作品集與官方預約管道</h2></div>
+  <div class="line-box">
+    <p>更多霧眉留色實拍、日式美睫款式與限時釋出空檔，歡迎加入官方 LINE 詢問預約！</p>
+    <div class="qr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&color=4A4244&bgcolor=FFFFFF&data=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40877kiykm" alt="SFei LINE QR Code"></div>
+    <p style="margin-bottom:16px;font-weight:600;color:var(--rose-d)">官方 LINE ID：@877kiykm</p>
+    <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="btn">點此一鍵加入好友並預約</a>
+  </div>
+</section>
+
+<section id="location">
+  <div class="sec-title"><small>Location &amp; Access</small><h2>工作室交通位置</h2></div>
+  <div class="loc">
+    <div>
+      <h3 style="color:var(--rose-d);margin-bottom:12px">SFei 舒菲美學</h3>
+      <p><strong>📍 地址：</strong>高雄市苓雅區新光路 54 號 2 樓（高雄總圖正對面）</p>
+      <p><strong>🚇 捷運：</strong>紅線「三多商圈站」2 號出口步行約 6～8 分鐘</p>
+      <p><strong>🚗 停車：</strong>新光路沿線停車格、高雄總圖地下停車場</p>
+      <p><strong>🕒 營業：</strong>採完全預約制（週日固定公休）</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=高雄市苓雅區新光路54號" target="_blank" class="btn btn-out" style="margin-top:12px">開啟 Google 地圖導航</a>
     </div>
+    <div><iframe loading="lazy" src="https://www.google.com/maps?q=高雄市苓雅區新光路54號&output=embed" title="SFei 舒菲美學地圖"></iframe></div>
+  </div>
+</section>
 
-    <div class="tabs-nav" role="tablist">
-      <button class="tab-btn active" onclick="openTab(event, 'tab-payment')">預約與付款</button>
-      <button class="tab-btn" onclick="openTab(event, 'tab-process')">霧眉操作過程</button>
-      <button class="tab-btn" onclick="openTab(event, 'tab-touchup')">補色說明</button>
-      <button class="tab-btn" onclick="openTab(event, 'tab-correction')">改眉須知</button>
-    </div>
+<footer>
+  <p><strong>SFei 舒菲美學</strong> ｜ 高雄市苓雅區新光路 54 號 2 樓（高雄總圖對面）</p>
+  <p style="margin-top:4px">官方 LINE：@877kiykm ｜ 採完全預約制（週日公休）</p>
+</footer>
 
-    <!-- 分頁 1：預約與付款（已刪除刷卡與無卡分期） -->
-    <div id="tab-payment" class="tab-panel active">
-      <h3>預約方式與付款說明</h3>
-      <ul class="notice-list">
-        <li><strong>完全預約制：</strong>為維護每位客人的施作品質與隱私空間，請提前透過官方 LINE（<code>@877kiykm</code>）預約時段，週日固定公休。</li>
-        <li><strong>定金保留規則：</strong>確認預約時段後，請於指定時間內完成定金匯款，收到款項後才算正式保留時段；定金可全額折抵當日消費金額。</li>
-        <li><strong>更改或取消預約：</strong>如需改期請於預約日前 3 天主動告知（可免費改期一次）；若當日臨時取消或無故未到，定金恕不退還。</li>
-        <li><strong>現場付款方式：</strong>僅提供<strong>現金付款</strong>及<strong>銀行轉帳（ATM／網銀即時轉帳）</strong>，請於施作當日結清尾款。</li>
-      </ul>
-      <div class="highlight-box">
-        💡 溫馨提醒：為維持服務品質，工作室空間有限，恕不開放攜伴（含寵物與孩童），感謝您的體諒與配合。
-      </div>
-    </div>
+<a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="float-line">💬 LINE 立即預約</a>
 
-    <!-- 分頁 2：霧眉操作過程 -->
-    <div id="tab-process" class="tab-panel">
-      <h3>日系柔霧眉操作流程（約 3～4 小時）</h3>
-      <ul class="notice-list">
-        <li><strong>1. 臉型與眉型溝通設計：</strong>依據您的骨骼輪廓、肌肉表情與日常妝容習慣，手繪設計最適合您的眉型，確認滿意後才開始操作。</li>
-        <li><strong>2. 客製化色乳調配：</strong>依髮色、瞳孔色與膚色調配植物性安全色乳，避免後期變紅眉或藍灰眉。</li>
-        <li><strong>3. 舒緩與精細上色：</strong>全程使用一人一套拋棄式無菌針具，操作過程溫和舒適，色澤自然通透。</li>
-        <li><strong>4. 術後居家照護教學：</strong>完成後會詳細說明一週內的清潔保濕方式與修復期注意事項，確保留色完美。</li>
-      </ul>
-      <div class="highlight-box">
-        ⏰ 霧眉與霧唇皆需細心雕琢，操作時間約需 3～5 小時，請預留充裕時間，趕時間者請勿預約。
-      </div>
-    </div>
-
-    <!-- 分頁 3：補色說明 -->
-    <div id="tab-touchup" class="tab-panel">
-      <h3>三個月內免費補色服務說明</h3>
-      <ul class="notice-list">
-        <li><strong>免費補色期限：</strong>凡施作本工作室紋繡項目（柔霧眉、美瞳線、歐式霧唇），皆贈送<strong>第一次操作日起算三個月內免費補色乙次</strong>。</li>
-        <li><strong>最佳補色時機：</strong>建議於初次操作後滿 1 個月（皮膚角質代謝穩定後）至 3 個月內主動私訊預約補色，調整留色深淺與細節。</li>
-        <li><strong>逾期補色規則：</strong>超過三個月期限者，將視同放棄免費補色權益，後續補色需依現場單次補色價格收費。</li>
-      </ul>
-      <div class="highlight-box">
-        📅 建議完成初次施作後，即可先與老師預約 1 個月後的補色時段，避免熱門時段額滿。
-      </div>
-    </div>
-
-    <!-- 分頁 4：改眉須知 -->
-    <div id="tab-correction" class="tab-panel">
-      <h3>舊底色改眉／改眼線／改唇重要須知</h3>
-      <ul class="notice-list">
-        <li><strong>務必先傳素顏照片評估：</strong>若過去曾做過霧眉、飄眉、眼線或繡唇，<strong>預約前請務必先傳送照片給老師評估</strong>，切勿直接匯款下訂。</li>
-        <li><strong>照片拍攝標準：</strong>請使用<strong>手機原廠內建相機、關閉所有美顏與濾鏡</strong>，在光線充足處拍攝「正臉直視鏡頭」的清晰素眉／素眼／素唇照。</li>
-        <li><strong>評估標準：</strong>若舊底色過深、過紅、眉型高低落差過大或超出理想範圍太多，可能需要先進行雷射淡色後才能重新設計，以確保最終美感。</li>
-      </ul>
-      <div class="highlight-box">
-        📸 未事先提供照片評估而直接預約者，現場若經評估無法直接覆蓋改眉，恕無法現場施作喔！
-      </div>
-    </div>
-  </section>
-
-  <!-- 作品集與官方 LINE -->
-  <section id="line-booking">
-    <div class="section-header">
-      <span class="en-sub">Portfolio &amp; Official LINE</span>
-      <h2>作品集與官方預約管道</h2>
-      <div class="hearts-divider">♡ ♡ ♡</div>
-    </div>
-
-    <div class="line-card">
-      <p>更多霧眉留色實拍、日式美睫款式與限時釋出空檔，歡迎加入官方 LINE 詢問預約！</p>
-      <div class="qr-box">
-        <img
-          src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&color=4A4244&bgcolor=FFFFFF&data=https%3A%2F%2Fline.me%2FR%2Fti%2Fp%2F%40877kiykm"
-          alt="SFei 舒菲美學官方 LINE QR Code (@877kiykm)"
-        />
-      </div>
-      <br />
-      <span class="line-id-badge">官方 LINE ID：@877kiykm</span>
-      <br />
-      <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" rel="noopener" class="btn-primary">
-        點此一鍵加入好友並預約
-      </a>
-    </div>
-  </section>
-
-  <!-- 交通位置 -->
-  <section id="location">
-    <div class="section-header">
-      <span class="en-sub">Location &amp; Access</span>
-      <h2>工作室交通位置</h2>
-      <div class="hearts-divider">♡ ♡ ♡</div>
-    </div>
-
-    <div class="location-grid">
-      <div class="location-info">
-        <h3>SFei 舒菲美學</h3>
-        <p><strong>📍 地址：</strong>高雄市苓雅區新光路 54 號 2 樓（高雄市立圖書館總館正對面）</p>
-        <p><strong>🚇 捷運交通：</strong>捷運紅線「三多商圈站」2 號出口步行約 6～8 分鐘</p>
-        <p><strong>🚗 停車資訊：</strong>新光路沿線設有路邊停車格，鄰近亦有高雄總圖地下停車場及多個收費停車場</p>
-        <p><strong>🕒 營業時間：</strong>採完全預約制（週日固定公休）</p>
-        <div style="margin-top: 18px;">
-          <a href="https://www.google.com/maps/search/?api=1&query=高雄市苓雅區新光路54號" target="_blank" rel="noopener" class="btn-outline">
-            開啟 Google 地圖導航
-          </a>
-        </div>
-      </div>
-      <div>
-        <iframe
-          class="map-frame"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=高雄市苓雅區新光路54號&output=embed"
-          title="SFei 舒菲美學地圖">
-        </iframe>
-      </div>
-    </div>
-  </section>
-
-  <!-- 頁尾 -->
-  <footer>
-    <p><strong>SFei 舒菲美學</strong> ｜ 高雄市苓雅區新光路 54 號 2 樓（高雄總圖對面）</p>
-    <p style="margin-top: 6px;">官方 LINE：@877kiykm ｜ 採完全預約制（週日公休）</p>
-    <p style="margin-top: 10px; font-size: 0.8rem;">&copy; SFei Beauty Studio. All Rights Reserved.</p>
-  </footer>
-
-  <!-- 右下角懸浮 LINE 預約按鈕 -->
-  <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" rel="noopener" class="floating-line">
-    <span>💬 LINE 立即預約</span>
-  </a>
-
-  <!-- 分頁切換腳本 -->
-  <script>
-    function openTab(evt, tabId) {
-      var panels = document.getElementsByClassName("tab-panel");
-      for (var i = 0; i < panels.length; i++) {
-        panels[i].classList.remove("active");
-      }
-      var buttons = document.getElementsByClassName("tab-btn");
-      for (var i = 0; i < buttons.length; i++) {
-        buttons[i].classList.remove("active");
-      }
-      document.getElementById(tabId).classList.add("active");
-      evt.currentTarget.classList.add("active");
-    }
-  </script>
+<script>
+function showTab(btn,id){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
 </body>
 </html>
