@@ -31,11 +31,12 @@ section{max-width:1040px;margin:0 auto;padding:54px 20px}
 .tag{display:inline-block;background:var(--blush);color:var(--rose-d);font-size:.78rem;padding:3px 10px;border-radius:50px;margin-bottom:10px}
 .price{font-size:2rem;font-weight:700;color:var(--rose-d);margin:6px 0}
 .price span{font-size:.95rem;font-weight:400}
+.orig-price{font-size:.85rem;color:var(--muted);text-decoration:line-through;margin-bottom:6px}
 .desc{font-size:.88rem;color:var(--muted);margin-bottom:16px}
 .card-btn{display:block;background:var(--blush);color:var(--rose-d);text-decoration:none;padding:9px;border-radius:50px;font-size:.9rem;font-weight:500}
 .card-btn:hover{background:var(--rose);color:#fff}
 .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.menu-box{background:#fff;border:1px solid var(--bd);border-radius:20px;padding:24px;box-shadow:0 8px 24px rgba(217,138,156,.1)}
+.menu-box{background:#fff;border:1px solid var(--bd);border-radius:20px;padding:24px;box-shadow:0 8px 24px rgba(217,138,156,.1);display:flex;flex-direction:column;justify-content:space-between}
 .menu-box h3{color:var(--rose-d);font-size:1.15rem;border-bottom:1px dashed var(--bd);padding-bottom:10px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
 .menu-box h3 span{font-size:.8rem;font-weight:400;color:var(--muted)}
 .menu-list{list-style:none}
@@ -43,12 +44,14 @@ section{max-width:1040px;margin:0 auto;padding:54px 20px}
 .menu-list li:last-child{border-bottom:none}
 .sub-note{display:block;font-size:.8rem;color:var(--muted)}
 .cost{font-weight:600;color:var(--rose-d);white-space:nowrap;margin-left:12px}
+.menu-footer-note{background:var(--blush);color:var(--rose-d);padding:10px 14px;border-radius:12px;margin-top:14px;font-size:.85rem;text-align:center}
 .tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:22px}
 .tab-btn{background:#fff;border:1px solid var(--bd);color:var(--text);padding:9px 20px;border-radius:50px;font-size:.92rem;cursor:pointer}
 .tab-btn.active{background:var(--rose);color:#fff;border-color:var(--rose)}
 .panel{display:none;background:#fff;border:1px solid var(--bd);border-radius:20px;padding:28px 24px;max-width:780px;margin:0 auto;box-shadow:0 8px 24px rgba(217,138,156,.1)}
 .panel.active{display:block}
 .panel h3{color:var(--rose-d);margin-bottom:14px;padding-bottom:8px;border-bottom:1px dashed var(--bd)}
+.panel h4{color:var(--rose-d);margin:14px 0 6px;font-size:1rem}
 .panel ul{list-style:none}
 .panel li{padding:6px 0 6px 18px;position:relative;font-size:.94rem}
 .panel li::before{content:"♡";position:absolute;left:0;color:var(--rose)}
@@ -92,44 +95,52 @@ footer{background:var(--blush);text-align:center;padding:28px 20px 76px;font-siz
   <div class="sec-title"><small>Special Offers</small><h2>限時優惠方案</h2></div>
   <div class="grid">
     <div class="card">
-      <div><span class="tag">含三個月內免費補色</span><h3>日系自然柔霧眉</h3><div class="price"><span>NT$</span> 2,500</div><p class="desc">客製化眉型設計，呈現如眉粉輕刷般的柔和妝感。</p></div>
+      <div><span class="tag">含免費補色</span><h3>訂製柔霧眉</h3><div class="price"><span>NT$</span> 2,500</div><div class="orig-price">原價 NT$ 3,999</div><p class="desc">客製化眉型眉色設計，呈現如眉粉輕刷般的柔和自然妝感。</p></div>
       <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="card-btn">預約此方案</a>
     </div>
     <div class="card">
-      <div><span class="tag">雙項目組合 ・ 含免費補色</span><h3>柔霧眉 ＋ 美瞳線</h3><div class="price"><span>NT$</span> 3,999</div><p class="desc">眉眼同步精緻有神，隱藏式內眼線自然放大雙眼。</p></div>
+      <div><span class="tag">雙項目組合 ・ 含免費補色</span><h3>柔霧眉 ＋ 美瞳內眼線</h3><div class="price"><span>NT$</span> 3,999</div><div class="orig-price">原價合計 NT$ 6,598</div><p class="desc">眉眼同步精緻有神，隱藏式內眼線自然放大雙眼。</p></div>
       <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="card-btn">預約此組合</a>
     </div>
     <div class="card">
-      <div><span class="tag">麻豆限定 ・ 含免費補色</span><h3>歐式粉嫩霧唇</h3><div class="price"><span>NT$</span> 1,500</div><p class="desc">改善唇色暗沉蒼白，打造水潤好氣色（需配合作品拍攝）。</p></div>
+      <div><span class="tag">麻豆限定 ・ 含免費補色</span><h3>歐式好氣色霧唇</h3><div class="price"><span>NT$</span> 1,500</div><div class="orig-price">原價 NT$ 3,999</div><p class="desc">改善唇色暗沉蒼白，打造水潤好氣色（需配合作品拍攝）。</p></div>
       <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="card-btn">預約霧唇麻豆</a>
     </div>
     <div class="card">
-      <div><span class="tag">新手體驗 ・ 約 1 小時完成</span><h3>角蛋白美睫護理</h3><div class="price"><span>NT$</span> 599</div><p class="desc">溫和拉提原生睫毛，自然捲翹不凌亂，適合日常素顏。</p></div>
+      <div><span class="tag">新手體驗價</span><h3>睫毛管理（角蛋白）</h3><div class="price"><span>NT$</span> 599</div><div class="orig-price">原價 NT$ 799</div><p class="desc">溫和拉提原生睫毛，自然捲翹不凌亂，適合日常素顏。</p></div>
       <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="card-btn">預約角蛋白體驗</a>
     </div>
   </div>
 </section>
 
 <section id="services">
-  <div class="sec-title"><small>Service Menu</small><h2>全項目服務價目</h2></div>
+  <div class="sec-title"><small>Service Menu</small><h2>全項目服務價目（原價表）</h2></div>
   <div class="menu-grid">
     <div class="menu-box">
-      <h3>半永久紋繡美學 <span>含三個月內免費補色</span></h3>
-      <ul class="menu-list">
-        <li><div><strong>日系自然柔霧眉</strong><span class="sub-note">客製眉型設計、植物性色乳調配</span></div><span class="cost">優惠 $2,500 / 原價 $4,500</span></li>
-        <li><div><strong>隱形美瞳線</strong><span class="sub-note">填補睫毛根部空隙，自然放大眼神</span></div><span class="cost">單做 $2,500 / 搭霧眉合購 $3,999</span></li>
-        <li><div><strong>歐式粉嫩霧唇</strong><span class="sub-note">改善烏唇暗沉、打造素顏水潤好氣色</span></div><span class="cost">麻豆價 $1,500 / 原價 $5,000</span></li>
-        <li><div><strong>他店舊底色改眉評估</strong><span class="sub-note">預約前請先傳無濾鏡素眉照評估</span></div><span class="cost">LINE 免費諮詢</span></li>
-      </ul>
+      <div>
+        <h3>即刻美顏・半永久紋繡 <span>原價</span></h3>
+        <ul class="menu-list">
+          <li><div><strong>訂製柔霧眉</strong><span class="sub-note">客製眉型眉色設計、植物性色乳</span></div><span class="cost">$3,999</span></li>
+          <li><div><strong>美瞳內眼線</strong><span class="sub-note">填補睫毛根部空隙，自然有神</span></div><span class="cost">$2,599</span></li>
+          <li><div><strong>歐式好氣色霧唇</strong><span class="sub-note">改善烏唇暗沉、打造素顏水潤好氣色</span></div><span class="cost">$3,999</span></li>
+          <li><div><strong>修眉毛（一人一刀片）</strong><span class="sub-note">衛生獨立拋棄式修眉刀片</span></div><span class="cost">$100</span></li>
+        </ul>
+      </div>
+      <div class="menu-footer-note">✨ 以上半永久紋繡含 3 個月內免費補色<br>🎁 紋繡及美睫嫁接新客可享 9 折優惠（不與特惠併用）</div>
     </div>
+
     <div class="menu-box">
-      <h3>美睫護理與舒壓芳療 <span>採完全預約制</span></h3>
-      <ul class="menu-list">
-        <li><div><strong>日式角蛋白美睫</strong><span class="sub-note">滋養原生睫毛、自然捲翹不凌亂</span></div><span class="cost">體驗價 $599 / 原價 $899</span></li>
-        <li><div><strong>客製化美睫嫁接（自然款 / 濃密款）</strong><span class="sub-note">依眼型比例設計，輕盈無異物感</span></div><span class="cost">$999 起（歡迎私訊款式）</span></li>
-        <li><div><strong>全身精油舒壓芳療</strong><span class="sub-note">肩頸背深層釋壓、身心放鬆療癒</span></div><span class="cost">歡迎 LINE 私訊詢問課程</span></li>
-        <li><div><strong>臉部保濕淨膚護理</strong><span class="sub-note">溫和清潔毛孔、深層補水修護</span></div><span class="cost">歡迎 LINE 私訊詢問課程</span></li>
-      </ul>
+      <div>
+        <h3>日式美睫嫁接 &amp; 睫毛管理 <span>原價</span></h3>
+        <ul class="menu-list">
+          <li><div><strong>自然單根 100–120 本</strong><span class="sub-note">根根分明、宛如天生自然纖長</span></div><span class="cost">$599</span></li>
+          <li><div><strong>微濃妝感 140–160 本</strong><span class="sub-note">自帶眼線感、精緻放大雙眼</span></div><span class="cost">$799</span></li>
+          <li><div><strong>濃密款（三葉草 / yy / 3D...）</strong><span class="sub-note">蓬鬆柔軟、立體豐盈妝感</span></div><span class="cost">$999</span></li>
+          <li><div><strong>睫毛管理（角蛋白）</strong><span class="sub-note">包堂買 3 送 1</span></div><span class="cost">$799</span></li>
+          <li><div><strong>卸睫服務</strong><span class="sub-note">本店卸睫續接免費 ／ 他店卸睫續接 $100 ／ 他店卸睫不續接 $100</span></div><span class="cost">$0 ~ $100</span></li>
+        </ul>
+      </div>
+      <div class="menu-footer-note">🌿 另有舒壓芳療課程，歡迎加入官方 LINE 私訊諮詢預約</div>
     </div>
   </div>
 </section>
@@ -155,34 +166,38 @@ footer{background:var(--blush);text-align:center;padding:28px 20px 76px;font-siz
   </div>
 
   <div id="t2" class="panel">
-    <h3>日系柔霧眉操作流程（約 3～4 小時）</h3>
+    <h3>霧眉操作過程（約 2.5～3 小時左右唷）</h3>
     <ul>
-      <li><strong>1. 眉型溝通設計：</strong>依臉型輪廓與日常妝容手繪設計眉型，確認滿意後才開始施作。</li>
-      <li><strong>2. 客製化調色：</strong>依髮色與膚色調配植物性安全色乳，避免後期變紅眉或藍灰眉。</li>
-      <li><strong>3. 無菌精細上色：</strong>全程使用一人一套拋棄式無菌針具，色澤自然通透。</li>
-      <li><strong>4. 術後照護教學：</strong>詳細說明修復期清潔與保濕方式，確保留色完整。</li>
+      <li><strong>1. 講解紋繡細節：</strong>操作前詳細說明流程、注意事項與色乳特性。</li>
+      <li><strong>2. 溝通設計：</strong>依臉型五官設計眉型與眉色，先畫眉給顧客看並確認滿意。</li>
+      <li><strong>3. 操作中：</strong>使用一人一套無菌拋棄式針具，過程溫和舒適，可以休息小睡、等著變美。</li>
+      <li><strong>4. 微調及確認：</strong>初步完成後與顧客做最後確認及部分微調。</li>
+      <li><strong>5. 術後保養說明：</strong>詳細講解居家術後保養細節及後續補色說明。</li>
     </ul>
-    <div class="tip">⏰ 霧眉與霧唇操作時間約需 3～5 小時，趕時間者請勿預約。</div>
+    <div class="tip">⏰ 全程約需 2.5～3 小時左右，請預留充裕時間，放鬆變美即可唷！</div>
   </div>
 
   <div id="t3" class="panel">
-    <h3>三個月內免費補色服務說明</h3>
+    <h3>補色說明（PERMANENT MAKE-UP）</h3>
     <ul>
-      <li><strong>免費補色期限：</strong>凡施作紋繡項目（柔霧眉、美瞳線、霧唇），皆贈送<strong>初次操作日起算三個月內免費補色乙次</strong>。</li>
-      <li><strong>最佳補色時機：</strong>建議於初次操作後滿 1 個月至 3 個月內主動私訊預約補色。</li>
-      <li><strong>逾期規則：</strong>超過三個月期限者視同放棄免費補色權益，後續補色需依現場單次補色收費。</li>
+      <li><strong>首次免費補色：</strong>首次贈<strong>兩個月內補色乙次</strong>（特惠活動方案依活動公告含 3 個月內免費補色）。</li>
+      <li><strong>後續補色計算方式：</strong>補色費用以<strong>半年、一年</strong>為計算；有在固定時間內回來補色，補色價格都不會變；如果<strong>超過一年，會以原價重新計費</strong>。</li>
     </ul>
-    <div class="tip">📅 建議初次施作完成後，即可先預約 1 個月後的補色時段。</div>
+    <h4>為何需要補色呢？</h4>
+    <ul>
+      <li><strong>1. 植物性色乳自然代謝：</strong>半永久紋繡使用植物性色乳，會隨著人體自然代謝淡化。</li>
+      <li><strong>2. 依個人留色狀況微調：</strong>上色的情況根據人的膚質、新陳代謝、保養方式而有所不同，補色可對上一次操作的留色情況進行調整，打造更完美的眉型。</li>
+    </ul>
   </div>
 
   <div id="t4" class="panel">
-    <h3>舊底色改眉／改眼線／改唇重要須知</h3>
+    <h3>改眉須知 ♡</h3>
     <ul>
-      <li><strong>務必先傳照片評估：</strong>若過去曾做過霧眉、飄眉、眼線或繡唇，<strong>預約前請務必先傳照片給老師評估</strong>，切勿直接匯款。</li>
-      <li><strong>照片拍攝標準：</strong>請使用<strong>手機原廠相機、關閉美顏與濾鏡</strong>，在光線充足處拍攝「正臉直視鏡頭」清晰素顏照。</li>
-      <li><strong>評估標準：</strong>若舊底色過深、過紅或超出理想範圍太多，可能需先雷射淡色後才能重新設計。</li>
+      <li><strong>拍照評估要求：</strong>需拍<strong>正面全臉、眼睛直視鏡頭、清楚的眉毛照片</strong>傳給老師評估。</li>
+      <li><strong>拍攝注意事項：</strong>請用<strong>手機內建相機拍攝</strong>，<strong>勿開濾鏡、勿開美顏、勿畫眉毛</strong>，光線要充足，老師才能準確評估是否能改眉唷！</li>
+      <li><strong>眉毛轉色費用說明：</strong>眉毛轉色費用另 <strong>+$1,000～$2,500</strong>（依複雜度計費）；<strong>不需轉色，價錢就一樣</strong>。</li>
     </ul>
-    <div class="tip">📸 未事先提供照片評估而直接預約者，現場若無法直接覆蓋改眉恕無法施作。</div>
+    <div class="tip">♡ 需不需要轉色，當面我們再一起講解溝通（預約前請務必先傳素眉照評估喔！）</div>
   </div>
 </section>
 
