@@ -7,12 +7,14 @@
 <style>
 :root{--bg:#FDF9F8;--blush:#F9ECEE;--rose:#D98A9C;--rose-d:#B96B7D;--text:#4A4244;--muted:#7D7275;--bd:#EED8DE}
 *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{font-family:-apple-system,BlinkMacSystemFont,"Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
 header{position:sticky;top:0;z-index:99;background:rgba(253,249,248,.95);border-bottom:1px solid var(--bd);padding:12px 20px}
 .nav{max-width:1040px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
 .brand{font-size:1.35rem;font-weight:700;color:var(--rose-d);text-decoration:none;letter-spacing:.08em}
 .nav-links{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .nav-links a{text-decoration:none;color:var(--text);font-size:.9rem}
+.nav-links a:hover{color:var(--rose-d)}
 .btn-sm{background:var(--rose);color:#fff!important;padding:6px 16px;border-radius:50px}
 .hero{background:linear-gradient(135deg,#FDF9F8,#F9ECEE);padding:60px 20px;text-align:center;border-bottom:1px solid var(--bd)}
 .badge{display:inline-block;background:#fff;border:1px solid var(--bd);color:var(--rose-d);padding:4px 14px;border-radius:50px;font-size:.85rem;margin-bottom:14px}
@@ -32,6 +34,15 @@ section{max-width:1040px;margin:0 auto;padding:54px 20px}
 .desc{font-size:.88rem;color:var(--muted);margin-bottom:16px}
 .card-btn{display:block;background:var(--blush);color:var(--rose-d);text-decoration:none;padding:9px;border-radius:50px;font-size:.9rem;font-weight:500}
 .card-btn:hover{background:var(--rose);color:#fff}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.menu-box{background:#fff;border:1px solid var(--bd);border-radius:20px;padding:24px;box-shadow:0 8px 24px rgba(217,138,156,.1)}
+.menu-box h3{color:var(--rose-d);font-size:1.15rem;border-bottom:1px dashed var(--bd);padding-bottom:10px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
+.menu-box h3 span{font-size:.8rem;font-weight:400;color:var(--muted)}
+.menu-list{list-style:none}
+.menu-list li{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-bottom:1px solid #FAF2F4;font-size:.94rem}
+.menu-list li:last-child{border-bottom:none}
+.sub-note{display:block;font-size:.8rem;color:var(--muted)}
+.cost{font-weight:600;color:var(--rose-d);white-space:nowrap;margin-left:12px}
 .tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:22px}
 .tab-btn{background:#fff;border:1px solid var(--bd);color:var(--text);padding:9px 20px;border-radius:50px;font-size:.92rem;cursor:pointer}
 .tab-btn.active{background:var(--rose);color:#fff;border-color:var(--rose)}
@@ -60,6 +71,7 @@ footer{background:var(--blush);text-align:center;padding:28px 20px 76px;font-siz
     <a href="#" class="brand">SFei 舒菲美學</a>
     <div class="nav-links">
       <a href="#promo">優惠方案</a>
+      <a href="#services">服務價目</a>
       <a href="#notice">預約須知</a>
       <a href="#line">官方LINE</a>
       <a href="#location">交通位置</a>
@@ -94,6 +106,30 @@ footer{background:var(--blush);text-align:center;padding:28px 20px 76px;font-siz
     <div class="card">
       <div><span class="tag">新手體驗 ・ 約 1 小時完成</span><h3>角蛋白美睫護理</h3><div class="price"><span>NT$</span> 599</div><p class="desc">溫和拉提原生睫毛，自然捲翹不凌亂，適合日常素顏。</p></div>
       <a href="https://line.me/R/ti/p/@877kiykm" target="_blank" class="card-btn">預約角蛋白體驗</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="sec-title"><small>Service Menu</small><h2>全項目服務價目</h2></div>
+  <div class="menu-grid">
+    <div class="menu-box">
+      <h3>半永久紋繡美學 <span>含三個月內免費補色</span></h3>
+      <ul class="menu-list">
+        <li><div><strong>日系自然柔霧眉</strong><span class="sub-note">客製眉型設計、植物性色乳調配</span></div><span class="cost">優惠 $2,500 / 原價 $4,500</span></li>
+        <li><div><strong>隱形美瞳線</strong><span class="sub-note">填補睫毛根部空隙，自然放大眼神</span></div><span class="cost">單做 $2,500 / 搭霧眉合購 $3,999</span></li>
+        <li><div><strong>歐式粉嫩霧唇</strong><span class="sub-note">改善烏唇暗沉、打造素顏水潤好氣色</span></div><span class="cost">麻豆價 $1,500 / 原價 $5,000</span></li>
+        <li><div><strong>他店舊底色改眉評估</strong><span class="sub-note">預約前請先傳無濾鏡素眉照評估</span></div><span class="cost">LINE 免費諮詢</span></li>
+      </ul>
+    </div>
+    <div class="menu-box">
+      <h3>美睫護理與舒壓芳療 <span>採完全預約制</span></h3>
+      <ul class="menu-list">
+        <li><div><strong>日式角蛋白美睫</strong><span class="sub-note">滋養原生睫毛、自然捲翹不凌亂</span></div><span class="cost">體驗價 $599 / 原價 $899</span></li>
+        <li><div><strong>客製化美睫嫁接（自然款 / 濃密款）</strong><span class="sub-note">依眼型比例設計，輕盈無異物感</span></div><span class="cost">$999 起（歡迎私訊款式）</span></li>
+        <li><div><strong>全身精油舒壓芳療</strong><span class="sub-note">肩頸背深層釋壓、身心放鬆療癒</span></div><span class="cost">歡迎 LINE 私訊詢問課程</span></li>
+        <li><div><strong>臉部保濕淨膚護理</strong><span class="sub-note">溫和清潔毛孔、深層補水修護</span></div><span class="cost">歡迎 LINE 私訊詢問課程</span></li>
+      </ul>
     </div>
   </div>
 </section>
